@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-30T17:44:45Z",
+ "generated": "2026-11-30T18:05:02Z",
  "engine_abi": 1,
  "hub_updated": "2026-11-30 15:29 UTC",
  "firmwares": [
@@ -2498,6 +2498,18 @@
      "sha256": "0f937abede88c2dca2220464aa843967d68d5e4438bb86e1f0899039c7d4a0b3",
      "size": 579432,
      "sig": "H/WSfTzkCiQ/d8N8GZbSLenWBu7vv4di4mxuVkOO2vJBOSewpW1FXvz3FgYSs7cBtRUFoZJVDYhJnylVr5roAQ=="
+    },
+    "ios-device": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261130-27/libcart_fadedsignal-2.5-ios-device-4ac011fd8413.a",
+     "sha256": "4ac011fd8413efe91926f42b81d7c7524d2ac3e044bf8c64b679b294b6fde2bf",
+     "size": 293032,
+     "sig": "7uXNDNREhgQHFf7jcHLWlbvL7Ufc7WgO0fuMkaM5gYQFE5B61QxRqaKbmUVzbNYT7I91l1c5O5amGe6aT80jAg=="
+    },
+    "ios-sim": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261130-27/libcart_fadedsignal-2.5-ios-sim-1ed6002cac8d.a",
+     "sha256": "1ed6002cac8d2b92906206dd64a095c2ca33343a473bcb1b9ee0a6449a30895c",
+     "size": 294872,
+     "sig": "O9vzo9rXplxcUT3z12yOtAYWYuCq5wGEc8e76JIEO/fKnocfyzwLo8hOUvNVsjDh86lQbmfDBSHYOEt/+H2ABA=="
     }
    }
   },
@@ -3660,6 +3672,18 @@
      "sha256": "ecf7c9e9ed8c3cf2935521fea9d6996b30a1633d3f9d25c6fabbcc348c5f4d72",
      "size": 300968,
      "sig": "aVLa+iMc8XNVMi3d1TGR2LbVRz4/qy8fj1eK1OH4SEauOfFeXXsUv+DF4v8YJ0/yOlAgvQHsznwD5j+IYVGKCQ=="
+    },
+    "ios-device": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261130-27/libcart_fomni-0.5.1-ios-device-03e7421e94b7.a",
+     "sha256": "03e7421e94b7ea617c7319b24fb839cf9a59b3351b4e492b5af2c679551262c8",
+     "size": 324336,
+     "sig": "31sjaYMS6CB60u1TU9b0J1jvtw8scOvExaQrwXwp/JpbVvTCNoR74JD96BifpyUgrnWA0XT6HU28IdFO0wfTAA=="
+    },
+    "ios-sim": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261130-27/libcart_fomni-0.5.1-ios-sim-42d031d59088.a",
+     "sha256": "42d031d59088eb08b10faf45eba8eb517ad82e0d17a4fc06daebff4592a7ebb3",
+     "size": 324552,
+     "sig": "HLNpPe+QFhlQlaVHZQk4Nt0n55NWTgBXSfofiOWVcwC2lYlHinYc5HVncXp/Et4xMT6Ocl4RsQjPpfPch/DRAg=="
     }
    }
   },
@@ -6673,6 +6697,18 @@
      "sha256": "95b5b6c1f8b0cd02c6d396e35b0ab7b0732b0ecc52bdb92bdc13a8e5b9dc161a",
      "size": 1105984,
      "sig": "Q+DuY1Rr5yTm6IrvLF4FUPp6PdMFkNA73P/PaI/RoarATDyZT1Fl3AmMKSFoa3F3qzsoK3lRGrwQ77yTAKauDQ=="
+    },
+    "ios-device": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261130-27/libcart_polly-0.6.5-ios-device-06fb2755cfb8.a",
+     "sha256": "06fb2755cfb8c262c25c025291f13efa6540550ef6e72772f3838df0befaeec0",
+     "size": 1350032,
+     "sig": "G0mgYLgQg9Fpa2XU/aMFmHaKUq+7q9ntwb2TawesgddRzz7PqWCnWsDlkGgCq+bm734JiQXgOw6I3zpxkwqfDA=="
+    },
+    "ios-sim": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261130-27/libcart_polly-0.6.5-ios-sim-f96413daa669.a",
+     "sha256": "f96413daa6690be75695fb4c49389e8ba9042eb25211950839841787e64fd517",
+     "size": 1355656,
+     "sig": "aJXp/sRySYvB0e5BvIc9yKX9zD4BGta+wS2/mIn/wefDZ6fmU1j1AdNVCcnWmu8C93fhaj9ZCTbayiOMBHl4Dw=="
     }
    }
   },
