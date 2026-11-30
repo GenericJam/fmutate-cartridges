@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-30T18:05:02Z",
+ "generated": "2026-11-30T18:22:39Z",
  "engine_abi": 1,
  "hub_updated": "2026-11-30 15:29 UTC",
  "firmwares": [
@@ -307,6 +307,18 @@
      "sha256": "d2f3fec9e30acac9dd49f6fd6bb3e4f742b480f7913a75f662c55f69c8b6b16c",
      "size": 299296,
      "sig": "HGcJCei09CzTQU2mNgY/TlMmhdY52p/UdG8FJCZ9D4ZhF7Q/Wh6mjdayhkrkQdFl8WVIvfGhh1Cat/LYFc00DQ=="
+    },
+    "ios-device": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261130-27/libcart_amb-1.3.3-ios-device-242519427710.a",
+     "sha256": "2425194277107d825e32273d34c317198448eee03908efd6383fcc865b1a77ad",
+     "size": 358312,
+     "sig": "wmtuFQhfEex0iEXnB9wmrUQcQmdQfLZ0q1mo6uvdX8171yYPevjUAG6tgyNqLXcPVnx8EunCTIW5SVWpMvNfAg=="
+    },
+    "ios-sim": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261130-27/libcart_amb-1.3.3-ios-sim-2ae2cd7b6243.a",
+     "sha256": "2ae2cd7b62434cee8074e8eaf30b706e6ed00b05c626e6dd9b4f66823a33b3cf",
+     "size": 357864,
+     "sig": "hcF5hmiALNLdnQ0ID68ooDsq9jfP2OE5SRan8cqB6AJo8sUBdROIm9m9KDETdNKTYCQrMC9iDYOHi45vyZRaDg=="
     }
    }
   },
@@ -6909,6 +6921,18 @@
      "sha256": "ecdc24235bf5bd48f594bc74938310de125ff5e10497285a36716d7354e190fb",
      "size": 1129728,
      "sig": "94MQg7X+FzjELw8j4fKqG99tCEwrpH93n7SKSRwNbJkyOo1AJ2gwkycLe1758StaOtcqq/MdHzIBOg4KAqFYDg=="
+    },
+    "ios-device": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261130-27/libcart_rainbow-1.1.5-rb5-ios-device-b0b38d28776d.a",
+     "sha256": "b0b38d28776deeb6d4baf4db4ed7f96639f1ce47f630bacc2302cda6114d9bc1",
+     "size": 1372888,
+     "sig": "6izxxfRvJXFOTf9WUg3VyIWSJFsNF32AUOlfkzfgYKt+sn91xno5h0irw+gbT7a1STsHJtABnLd7qUsm3440Ag=="
+    },
+    "ios-sim": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261130-27/libcart_rainbow-1.1.5-rb5-ios-sim-d648959a196c.a",
+     "sha256": "d648959a196c9c74d6ef8c6dbaf6a7e40b1814ce00b6488d5714bbeb6a20ea02",
+     "size": 1384256,
+     "sig": "bDB0X7IjmIHDstOUHOcbMqbkjr2mYKz1n+jZ+yOD4LeOLEFsnUKCEsvkOnBnCFLWpRv74RwiZBR0+YwYExHWBA=="
     }
    }
   },
