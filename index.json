@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-02T00:23:17Z",
+ "generated": "2026-12-02T00:33:22Z",
  "engine_abi": 1,
  "hub_updated": "2026-12-01 23:17 UTC",
  "firmwares": [
@@ -6986,6 +6986,18 @@
      "sha256": "157cd198aac02ff39166647f2d04612501862b94bdfa26fdd12a5c16005986f5",
      "size": 1129840,
      "sig": "rLASDiTnC5TLUfRRQbjXI9U+9y7fqWW6WDHFY85h0MAQwF/CWwT7/3esjOOsVQJDjfSb8gKw5q3zHZNk0X2nCw=="
+    },
+    "ios-device": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261202-28/libcart_rainbow-1.1.5-rb5.1-ios-device-f1f592031ff1.a",
+     "sha256": "f1f592031ff1971191ea4b4b567ef2ca668d2b6aea3b4275011d0d870c1566fa",
+     "size": 1372752,
+     "sig": "Utd5qWv9X3Q4vj4LQstUVysyTHOMqQc3GQzH0oMxRF4M95B32xgmigEGEF/utXSa2p1xDs/cOI2zJ7bDxyabAw=="
+    },
+    "ios-sim": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261202-28/libcart_rainbow-1.1.5-rb5.1-ios-sim-0b65b622a965.a",
+     "sha256": "0b65b622a965e91629a06d9d43083c9ca258525d86475b29f1032ca47021b748",
+     "size": 1384528,
+     "sig": "QarGiQUy3o6AjxBm1VygZ0B31J8MOEvi0eVHcEe18FuD8Kj3I9HGjIj/YyOvqsJbxrQKkKmbBzkIKdiliwsWDw=="
     }
    }
   },
