@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-04T06:27:06Z",
+ "generated": "2026-12-04T06:31:36Z",
  "engine_abi": 1,
  "hub_updated": "2026-12-04 06:02 UTC",
  "firmwares": [
@@ -5069,6 +5069,18 @@
      "sha256": "7eb711376737f2d072398f3c55241ca961b03f1681dd422105e3fe86de47e062",
      "size": 1868104,
      "sig": "J3OJ3NFxUVSRiZfGBCiEByahBzF6JmH9rziM6x93TilsLq5zury9o0rgACwHbUFyezYPIMnzGV8P6IK2jOrsAg=="
+    },
+    "ios-device": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261204-30/libcart_loom-0.23-ios-device-6fd6f300253e.a",
+     "sha256": "6fd6f300253e8f799194c0afa9f00274a584e1bc0ce8989889986827263c4093",
+     "size": 2173024,
+     "sig": "+BfMAIJnCe3Frg3IXeyOgSIDcNrGvKG4oExS9i5G/FbYLNLpdR2p/OXAQ6CHcLMMcdd2MTMvCH3ZgBhqakVsAw=="
+    },
+    "ios-sim": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261204-30/libcart_loom-0.23-ios-sim-9ca09524c165.a",
+     "sha256": "9ca09524c1656b3f8f115ddc1f6d3208711903598023674f945bf6a2eb61832d",
+     "size": 2184288,
+     "sig": "00fJ6YJCAVhQBxoJVMCvZU7w6YQfJDClVMXwUGajoL0DcI5r1ikZcqchE4QSd8vVoEeQIbY+iYzjH4HSBtMJCg=="
     }
    }
   },
