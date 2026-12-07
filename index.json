@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated": "2026-12-06T14:38:07Z",
+ "generated": "2026-12-07T17:27:08Z",
  "engine_abi": 1,
- "hub_updated": "2026-12-06 12:41 UTC",
+ "hub_updated": "2026-12-07 15:03 UTC",
  "firmwares": [
   {
    "id": "adrift",
@@ -324,9 +324,9 @@
   },
   {
    "id": "araminta",
-   "version": "4.9",
+   "version": "5.0",
    "repo": "Wulgaren/Araminta",
-   "commit": "334838ae369ff0ec4a6e1d5a73c3be701f250544",
+   "commit": "f97b00a1ba033c210b99cfaee723fa6936f6b79a",
    "pin": "tag",
    "name": "Araminta",
    "license": "GPL-3.0",
@@ -337,41 +337,41 @@
     "status": "match",
     "level_diff_db": 0.0,
     "spectrum_corr": 1.0,
-    "screen_diff": 1.3,
+    "screen_diff": 1.8,
     "notes": ""
    },
    "added": "2026-11-22",
-   "updated": "2026-11-26",
+   "updated": "2026-12-07",
    "assets": {
     "android-arm64-v8a": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261126-22/libcart_araminta-4.9-android-arm64-v8a-c4ed454fe627.so",
-     "sha256": "c4ed454fe627dff3a2faea02d0b60cb5ab982dd922e83edb7206d8e0b77b3ef6",
-     "size": 1176656,
-     "sig": "X6jbg+bY9KDiAajMNADAJyq4ZV+pJUhWDEQvMgNVqTiFpXSO6mLUKiyvaxRkA4+Fd2XrGoxm6GjwbBvd3j+9Ag=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_araminta-5.0-android-arm64-v8a-c46e150f5c8d.so",
+     "sha256": "c46e150f5c8d88035bf464be27ea3f2a3ae1b5b0fa1b3879a87448b784ff2692",
+     "size": 1176424,
+     "sig": "uodP42oyN2LS/0hmQnKER3r7O22mVj/H/IksgFjyzZWDHixbkIhC4y3C1K2swKITEYfcG7A/ZJOAd9iEpIcPBw=="
     },
     "android-armeabi-v7a": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261126-22/libcart_araminta-4.9-android-armeabi-v7a-8c5fd9141cac.so",
-     "sha256": "8c5fd9141cacdbdd964ca418f341f8983d0051c0feb436b6b963428982932dd2",
-     "size": 1149792,
-     "sig": "hc/6JyLkWJPSrzshpcnHPdahqxir6a2/N0s/mdpYcugZEPHWCzxv0tepIQZ0BfBn97l5PE1jVwYdAraOHzWYAA=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_araminta-5.0-android-armeabi-v7a-dad86f227661.so",
+     "sha256": "dad86f22766121eb8b6dc91beb76088f392137f3585da28cf1faafb2e1304ec3",
+     "size": 1150456,
+     "sig": "/yEXRDU5hD5rHrxEg1gtv4VpHAvF42ncVt5tJA7rbnE6rqtURI8vTMeg6R1cSdsei6nlABTNkb4VZVDisyQyDg=="
     },
     "android-x86_64": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261126-22/libcart_araminta-4.9-android-x86_64-d20a63156e38.so",
-     "sha256": "d20a63156e386845faceba6fff341d7bc96db9fa5ccf3ea1056cae2d14752885",
-     "size": 1240616,
-     "sig": "2YQe6LWZKSsWav74UPPOANKn8BrLTbJJFpSHe1Cgrm+/lpJArUVcTlIlDkixoOIBX46h/f7TTfek0dZR0eQxCg=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_araminta-5.0-android-x86_64-d28732cb5d70.so",
+     "sha256": "d28732cb5d70d9ba0e23aa325e468690bd04bc22d4567d084a81bda6c6e53c65",
+     "size": 1240024,
+     "sig": "1CArMZonLUbVE/EeHd0USVYdMbauSxwe2lu7Xx5mWq8dZhqBpCmQdqQx+H+1FZMABFMUdkJDotiE9GDLCB5wCw=="
     },
     "ios-device": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261126-22/libcart_araminta-4.9-ios-device-bbbdc37712c9.a",
-     "sha256": "bbbdc37712c9dc984048dbae59b65b6eb76c94d7e04986849410887f4d07ac19",
-     "size": 1542680,
-     "sig": "EL+Qz7tP+WjmtOBCQL1kuJBC3TIU+1LuoArsJ/OX+L+EpSwdbqjNTpHF6RBcDl35H7xNNJe7yr1LAkHRJZdvAg=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_araminta-5.0-ios-device-903b08204fa6.a",
+     "sha256": "903b08204fa6cf9afdcc579121e901f57f787e7b9d83de9ebdee432107ab03b7",
+     "size": 1542848,
+     "sig": "/JZpPjheyFC3lmxeSKzPCaSM7OKhMaAykxgX6QTPJc++HD1BPHxnUtPY4W9mFHkMOSdoJYzYM2+DYstsYtzlAA=="
     },
     "ios-sim": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261126-22/libcart_araminta-4.9-ios-sim-ea36de7b8fb4.a",
-     "sha256": "ea36de7b8fb4c38540535d99d2e65435985c37681234a930e6bcd80e52be4d64",
-     "size": 1550360,
-     "sig": "V+qkxWqGSs1EZiJoiltyEAXhSUrS1dWzaBbxysPSUPnkYplt6RbkvlBINCF2AqinPB//kUKMtBOb1JXQ0XRkDA=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_araminta-5.0-ios-sim-e53f0e12bbb4.a",
+     "sha256": "e53f0e12bbb4a5dc5e716357c77893dc57440a34df98935023860d2a4dafc513",
+     "size": 1550512,
+     "sig": "DlZp2HFl4GelGpI29LvdTzBExdg1zohJTnCxQMQe0ol+B+ly71G0x+Pu2+yF0kBUPl/e8jGqIfXZD7UYEJtfAQ=="
     }
    }
   },
@@ -906,6 +906,112 @@
    }
   },
   {
+   "id": "bigscreenbirdsoftheworld",
+   "version": "1.0.0",
+   "repo": "pfkellogg/fm1-birds",
+   "commit": "43d43adb89ce005552cf9bf4ba6031502e8cd8dc",
+   "pin": "tag",
+   "name": "BIG SCREEN BIRDS OF THE WORLD",
+   "license": null,
+   "recipe": "web",
+   "build": "clean",
+   "patches": [],
+   "parity": {
+    "status": "match",
+    "level_diff_db": 0.8,
+    "spectrum_corr": 0.999,
+    "screen_diff": 0.1,
+    "notes": ""
+   },
+   "added": "2026-12-07",
+   "updated": "2026-12-07",
+   "assets": {
+    "android-arm64-v8a": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_bigscreenbirdsoftheworld-1.0.0-android-arm64-v8a-195664a9cc93.so",
+     "sha256": "195664a9cc93b758be904fd3e7438134df64e8ead9c6421ccefd4d75008226db",
+     "size": 543464,
+     "sig": "DF2FPMj6IpjcVoX5t3Tli6nJmxLuZDBtnIe62Oah48o1JvSMG8jMDTa3tMExIpDZp9qMi+uNfDIBcMCcq8QPCg=="
+    },
+    "android-armeabi-v7a": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_bigscreenbirdsoftheworld-1.0.0-android-armeabi-v7a-7d099107e222.so",
+     "sha256": "7d099107e222e2e43fb9736f890bc22b324a8b4307c5dadefa07c29d2baca970",
+     "size": 528496,
+     "sig": "0la11ZFat8F/VBGTmBbAOnXJ1/cFDea6SUNSMRDacLV0TIzAo2dRilRwxF6T/YlUhsJh/MlxZyl5xmkbldorCg=="
+    },
+    "android-x86_64": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_bigscreenbirdsoftheworld-1.0.0-android-x86_64-2ef733cc0a08.so",
+     "sha256": "2ef733cc0a089d97914bd66e1554170ab82fdccac0cec1eb2902bf64308f7e99",
+     "size": 547832,
+     "sig": "w03aMHoxTsoop+mcIU53PEksgmU6uqzK7FJDnjmWsY5jmBAZnEGZO5+ZJsJHJo/k2Wn2OaqvJnqofs0dcFgeAQ=="
+    },
+    "ios-device": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_bigscreenbirdsoftheworld-1.0.0-ios-device-f1499095720a.a",
+     "sha256": "f1499095720ab31856a8b46e1c2579e6c7fc6b88cc78d9718d56f378a8864095",
+     "size": 587280,
+     "sig": "3640d55qlpotlPcZSQNpoJiGap1E80R3IdL1dgR165seZxq6EaEVN+eUx5nnNrMf/eZO4Xw7zxKADYgw3fxsBQ=="
+    },
+    "ios-sim": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_bigscreenbirdsoftheworld-1.0.0-ios-sim-658fedde2eee.a",
+     "sha256": "658fedde2eee016b02cf7746ecab5c7d0e862cc511e4b71c67814fa59e440c87",
+     "size": 587400,
+     "sig": "SAKKagzpuIo8gtBHc/DwXxkcvo0fZ3EGfKQ3lnH+hGaOfDANRLRLZo22BObmhqL6ZjcslpP2iOGn17Bm2Eq4AQ=="
+    }
+   }
+  },
+  {
+   "id": "bigscreensfx",
+   "version": "1.0.0",
+   "repo": "pfkellogg/fm1-sfx",
+   "commit": "3737ccf410c1b3121c91c63b019d6fd9be4d5818",
+   "pin": "tag",
+   "name": "BIG SCREEN SFX",
+   "license": "MIT",
+   "recipe": "web",
+   "build": "clean",
+   "patches": [],
+   "parity": {
+    "status": "silent",
+    "level_diff_db": -16.1,
+    "spectrum_corr": null,
+    "screen_diff": 7.8,
+    "notes": "no sound from a chord or PLAY in either"
+   },
+   "added": "2026-12-07",
+   "updated": "2026-12-07",
+   "assets": {
+    "android-arm64-v8a": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_bigscreensfx-1.0.0-android-arm64-v8a-9f944cb5b87a.so",
+     "sha256": "9f944cb5b87a18db65f1361ee6f94e941c1afc95ff2cad26c8d984ee2e1a0522",
+     "size": 582264,
+     "sig": "Uw1Osuwv3yN+Zi+Tn5BhpS/WO6/okueszD9ajt+g6oz+EKjTemn49n6VfG2HvpRiTWqeI0jR83ThS50yi0p+Cw=="
+    },
+    "android-armeabi-v7a": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_bigscreensfx-1.0.0-android-armeabi-v7a-77c01e29d730.so",
+     "sha256": "77c01e29d730d9882eecc5559e29ada7716fdcf17649386e046c4abc4ccbc9fc",
+     "size": 568748,
+     "sig": "fWrVG493bp68/CizkR0RHcvp7YGS3OHfhqZhRs1P3Vni+UUWOFjmuCOdXlcNEYMvzGFlEFg4Yb5RvpZbL4bQAQ=="
+    },
+    "android-x86_64": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_bigscreensfx-1.0.0-android-x86_64-d7c6c2d5ba78.so",
+     "sha256": "d7c6c2d5ba784c7caff20054411fab494d5d70f2ab62ab503dc5ae301088a501",
+     "size": 591120,
+     "sig": "bFrSQoRLfvl57tLEYNZH8uQZcB+EU2sxXgE3kSuIMw+P8fev9DrLnoc7NrQiWR+m+PmIu+L4LvTgFnigotzlDQ=="
+    },
+    "ios-device": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_bigscreensfx-1.0.0-ios-device-7371b136a981.a",
+     "sha256": "7371b136a9817fb79e7d8d23546bba904b69f6b47bdda41c3c0f4f2c30537eda",
+     "size": 636024,
+     "sig": "XfnqK3CkcVJlX1TCiwFlpxcON07lKvAX+ZrBlasXx1UpZh45ELdk0/Kz/rzfT2PV8Y2mctFzR9tr14v+bZxTBg=="
+    },
+    "ios-sim": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_bigscreensfx-1.0.0-ios-sim-3a0c76b26fdf.a",
+     "sha256": "3a0c76b26fdf5846ab572931e3ff889e8908c6c1a2ab6404761f4e5d90851ea0",
+     "size": 636504,
+     "sig": "PsxB4QkaLie+JxaMQT/jdT669NqSnk3hfOAjg8RrgjbPs+mUTjhgPJEitMSFuame0q+DIlg4YQgZ51a8B2TMCg=="
+    }
+   }
+  },
+  {
    "id": "bubba",
    "version": "0.10.0-beta",
    "repo": "Erbubar23/bubba-machine",
@@ -1378,6 +1484,112 @@
      "sha256": "9a1dbca54bc4b033ca1d460a547a15519220077a7e87a9bae0119672dfaad560",
      "size": 379456,
      "sig": "uiqRQ8lUIb6tG48PgvJynCKMUVRmpQtIzOr3+njpgcvfhDtx5smCqwinxJ80LNUU/uHOW6mmA1TZ5e23OKS9CA=="
+    }
+   }
+  },
+  {
+   "id": "comeandplay",
+   "version": "2.6",
+   "repo": "FranPeeeee/come-and-play-fm1",
+   "commit": "31ab0428194c511aca7cba8484fe021d10f3c052",
+   "pin": "tag",
+   "name": "Come and Play",
+   "license": "GPL-3.0",
+   "recipe": "dinghy",
+   "build": "clean",
+   "patches": [],
+   "parity": {
+    "status": "match",
+    "level_diff_db": 6.1,
+    "spectrum_corr": 1.0,
+    "screen_diff": 2.7,
+    "notes": ""
+   },
+   "added": "2026-12-07",
+   "updated": "2026-12-07",
+   "assets": {
+    "android-arm64-v8a": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_comeandplay-2.6-android-arm64-v8a-efc3c83ec25c.so",
+     "sha256": "efc3c83ec25cab5b1c0596703777bd43a9e29cd7b56b21057c2b2ae4a53b8868",
+     "size": 910176,
+     "sig": "0W76RAogeY2iqobiCQXqKPx1vqOuhZ0J3J6vuDyD0NQ9mEvgLl3889E059CVS6xTIMQRyVIhG2YZmP3HW1yWAg=="
+    },
+    "android-armeabi-v7a": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_comeandplay-2.6-android-armeabi-v7a-42635fa46876.so",
+     "sha256": "42635fa46876a979f366486998f218a3e4ef25f0f817f4dca0332f54de27e9eb",
+     "size": 921048,
+     "sig": "4F5TRpE87SSZ6GF5a4a3uiVvG8eJd1OKag0Q0OLHUTOD1QMx3jqM9oi9/1L+uDvcZDeXPQkudgRt2uPie1vmCw=="
+    },
+    "android-x86_64": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_comeandplay-2.6-android-x86_64-3254a2cf11df.so",
+     "sha256": "3254a2cf11df52470c49b885c2626637f193f732a665d7de912826701b87193d",
+     "size": 934104,
+     "sig": "FgDxQd8rF2AoQ7UmlU4pNcZS0apW5XLfoWfJ1IFqx9b5gZu2ZMh/ZA5q2tT/+kMZHCBUqDdbrGB0OcluqOWnCg=="
+    },
+    "ios-device": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_comeandplay-2.6-ios-device-afed8bf1b141.a",
+     "sha256": "afed8bf1b14133e082511316724ec4f911598babbebceaba9729af1745355bad",
+     "size": 676640,
+     "sig": "lxqK2OwCAQEx7lKY71w9B6/FutqttsXroAgfrG0nAVbcb+wt/yZUw5Zjlwxx2UhhVSURKSQNRom7uJfNLuZqAg=="
+    },
+    "ios-sim": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_comeandplay-2.6-ios-sim-d0e3d0610d83.a",
+     "sha256": "d0e3d0610d83aa63676ec649954299e252b3e854edd07cf569d9ff187beeced7",
+     "size": 679920,
+     "sig": "P2DSlle9hAVmc3C+McZois6aqXSROM5B+p56G2+Ch9UBDIUPAjRO6Ue9N1nOgA5MhrrwR9PCILzfKu2fSa2+Cw=="
+    }
+   }
+  },
+  {
+   "id": "composer",
+   "version": "1.0.0-rc3",
+   "repo": "cindulasai/fm1-composer",
+   "commit": "567ba2f3dd9c5f6e300084eec62b6bb3f1a7ad3a",
+   "pin": "provenance",
+   "name": "COMPOSER",
+   "license": "GPL-3.0",
+   "recipe": "dinghy",
+   "build": "clean",
+   "patches": [],
+   "parity": {
+    "status": "silent",
+    "level_diff_db": 0.0,
+    "spectrum_corr": null,
+    "screen_diff": 0.0,
+    "notes": "no sound from a chord or PLAY in either"
+   },
+   "added": "2026-12-07",
+   "updated": "2026-12-07",
+   "assets": {
+    "android-arm64-v8a": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_composer-1.0.0-rc3-android-arm64-v8a-178e7e380fd9.so",
+     "sha256": "178e7e380fd9f1e8649cd40cfad53bca4dec450d0847a6b8fc10d9b1b2fa81f4",
+     "size": 707824,
+     "sig": "ved+GWfM6Wam6rUuZN8Yk4wc5C7Bw8LHlAjXdJ4LWCu5+6xF4yn2roDfg29L+2vgXaWnwJEqvvWWnrf1KXW0Dg=="
+    },
+    "android-armeabi-v7a": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_composer-1.0.0-rc3-android-armeabi-v7a-5050dce67ac6.so",
+     "sha256": "5050dce67ac6cc2941c6fe2900a4baada87256f773ea344c4e56122f3d93f2fc",
+     "size": 701140,
+     "sig": "YBpjuZqbTWfHmCTbvizU46IF8HyGpVivfSJFOrvMFAyPvMRyybdQM4O1Y4DWU5SzECQOS1kIkTcEtoFuM2tIAQ=="
+    },
+    "android-x86_64": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_composer-1.0.0-rc3-android-x86_64-01066c44c588.so",
+     "sha256": "01066c44c5887f1844b7084b3437b8d849f2731f8cd0b804e8658edc76ed02d1",
+     "size": 752528,
+     "sig": "KzLDdRqJVjZECCvei4dNtHJLAdojdozlPvLpDLJX2z3DtnqfHHD7HvdDFs1frLp8zpoifNglnhzePAEG9rvgAQ=="
+    },
+    "ios-device": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_composer-1.0.0-rc3-ios-device-29d5dfd96352.a",
+     "sha256": "29d5dfd9635283c60094903768606268969688648ac903c83b6168c0f037b981",
+     "size": 894232,
+     "sig": "upVwd1bvkMVKgt2VswL+PZY4wQFmaZaXBhtF5xaRVWvsdeRalCPVynXdwNvAK0LiqupS1AVkcrftXHbtRA3bBg=="
+    },
+    "ios-sim": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_composer-1.0.0-rc3-ios-sim-d0af81e2d1dd.a",
+     "sha256": "d0af81e2d1dd763357f4bb4ed67b0007761693b99a3571cedf85a1b9000f3910",
+     "size": 897616,
+     "sig": "lZfVwW2se/Ppck/GK2mYAWxNKDNMDaRq+Ndhqqnu78rpOkSqK8e8oODCDXfwO1um8PDsNf9kziTbOBo66ZDaAw=="
     }
    }
   },
@@ -2020,6 +2232,59 @@
    }
   },
   {
+   "id": "davidschoirs",
+   "version": "0.1.0",
+   "repo": "crystalin/fm1choirs",
+   "commit": "3a75afa45b150cdce613b837ae1b218fa213cfe7",
+   "pin": "tag",
+   "name": "David's choirs",
+   "license": "MIT",
+   "recipe": "web",
+   "build": "clean",
+   "patches": [],
+   "parity": {
+    "status": "match",
+    "level_diff_db": 0.4,
+    "spectrum_corr": 0.999,
+    "screen_diff": 1.0,
+    "notes": ""
+   },
+   "added": "2026-12-07",
+   "updated": "2026-12-07",
+   "assets": {
+    "android-arm64-v8a": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_davidschoirs-0.1.0-android-arm64-v8a-3427e4297a7c.so",
+     "sha256": "3427e4297a7c3fb3a331fa6b0728664cf78347b0385d890f730ea3d00e78135a",
+     "size": 289520,
+     "sig": "T2/qepeEJ08MWlDUKP+qkvHQ3SBwFDwNz7PO12/aZ6LtKwxm5gOV2DJ8O3/Gb2+P8Crsl+VxIc0EW5axmfwNAg=="
+    },
+    "android-armeabi-v7a": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_davidschoirs-0.1.0-android-armeabi-v7a-79005602a819.so",
+     "sha256": "79005602a8199055eff642cc20bdec059440c6f4bdd9c63876da044b9ca2a1a9",
+     "size": 269096,
+     "sig": "jEquxb8PPVYV9xvr8yJho+FI6iCbZ9J3AR2xX/6hulCFnsPrzgn5p3Po0ooRemtQZCrQB6i2TYktOzkUUIk8AQ=="
+    },
+    "android-x86_64": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_davidschoirs-0.1.0-android-x86_64-b43aa7189bbf.so",
+     "sha256": "b43aa7189bbf0ab59059bcf0e06194e714bead4afc9d4d37912a5ae54421390a",
+     "size": 289880,
+     "sig": "XbUqlrOinDqTCKSITmRS0gYe01dGIlXMMunR8CQmSrJk0sUMkWvx7YKxKrnQJKiBS8UTeKYc9nD2pprI4j6tCw=="
+    },
+    "ios-device": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_davidschoirs-0.1.0-ios-device-4f3fbed5ff4f.a",
+     "sha256": "4f3fbed5ff4f92b4afdb3a854df3434ef767ebec35b7a3535be213b20fd357ac",
+     "size": 321640,
+     "sig": "+9IRN5DQ6H2xeyGUZDi24K5atRByp5/fYJEIj6og6Ph9EujX3Aek882lHeMWzD2Tw045p8ka5cUpe8abhR6TDw=="
+    },
+    "ios-sim": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_davidschoirs-0.1.0-ios-sim-c25a8164c1fd.a",
+     "sha256": "c25a8164c1fd9453c93e2684d3609e5210419892b5d130c3a632dc60eb9a0a62",
+     "size": 321824,
+     "sig": "N0y+VgUWL2g2cPfoIi48CSWqcUuMrzGwfRQgpiQrobbOdGLRZZU3hYroxZA56PoeGEukckN1J1qvqMOT+q8HBA=="
+    }
+   }
+  },
+  {
    "id": "demake",
    "version": "0.4.25",
    "repo": "InigoHernandez/demake-synth",
@@ -2151,6 +2416,59 @@
       "pitch_bend": true,
       "note_pressure": true
      }
+    }
+   }
+  },
+  {
+   "id": "doublerainbow",
+   "version": "1.1",
+   "repo": "joshbartlettband-web/Double-Rainbow",
+   "commit": "e9ae961eaad1272b2b9431e701d360abf933e51d",
+   "pin": "tag",
+   "name": "Double Rainbow",
+   "license": "GPL-3.0",
+   "recipe": "web",
+   "build": "clean",
+   "patches": [],
+   "parity": {
+    "status": "match",
+    "level_diff_db": -0.1,
+    "spectrum_corr": 0.999,
+    "screen_diff": 1.4,
+    "notes": ""
+   },
+   "added": "2026-12-07",
+   "updated": "2026-12-07",
+   "assets": {
+    "android-arm64-v8a": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_doublerainbow-1.1-android-arm64-v8a-8b9e5d12c007.so",
+     "sha256": "8b9e5d12c007f0784f55ba780123853ce0fbed4af2b0965b57846fafff8adfa0",
+     "size": 1027536,
+     "sig": "QZynuFQVT1eJboLo5mh+qi6AETPAsxKWENO39ZMJsLkWAGoffd0THKMHAPTnSXCkYZCSlFOO6XFuBg1D5avnAA=="
+    },
+    "android-armeabi-v7a": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_doublerainbow-1.1-android-armeabi-v7a-4a3dcf065adf.so",
+     "sha256": "4a3dcf065adf22d14523699e2cfbe4dcb7bda981ef97bb6e0bafc9e5fe8f43fa",
+     "size": 979140,
+     "sig": "JQeskT+1JZUPr9cymMx4nBd1IdAyFAfe/FROIT2f8ovl74bZyzYkIA6zgS+5WMqwjBwVBdDyb20f4ojgFchoCw=="
+    },
+    "android-x86_64": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_doublerainbow-1.1-android-x86_64-d323cb7600e5.so",
+     "sha256": "d323cb7600e5a153bd05c19aa24737c989b99861e4dde0013c5f751281c38a9c",
+     "size": 1094736,
+     "sig": "u34KDXIv/LcjzYvj0QzJhVxnxGGs5i/ZgbCsbB+qK1spaFaS2NU06T1DF4gBPSJ8iMkfIFM0Op++niyVWLQTCA=="
+    },
+    "ios-device": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_doublerainbow-1.1-ios-device-54ad4eb8b81b.a",
+     "sha256": "54ad4eb8b81bd17ea5dfd5a02db798d5fa2d16308c1d17d76496be902a1959ef",
+     "size": 1350464,
+     "sig": "elNVfQ2EdE0D1abzaJYErxlzHo7Ya0m8Ikmwrf+vsM8Vkx8JvAJ3EN5ARTPM6goXXbr/Iy1J0C8QyC2vCXJZBA=="
+    },
+    "ios-sim": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_doublerainbow-1.1-ios-sim-94c7eaf33586.a",
+     "sha256": "94c7eaf33586e4ff3dcd72d3cd3c60174f5d33cf9eadd6dc9cf9ed15635d27e2",
+     "size": 1363272,
+     "sig": "TiIP9b89QV9wMeQf/N4/Y8jvEUm5wRP3S/T3rpJK2DeNWxV2Ltd+iOPe1AqpQT1KXdlQx0hGAFZKYTCotlvzAg=="
     }
    }
   },
@@ -2315,9 +2633,9 @@
   },
   {
    "id": "dub",
-   "version": "1.6.0",
+   "version": "1.6.1",
    "repo": "sbegueria/fm1-dub",
-   "commit": "97c320e7c91005d4881f0f76b92bdf722c47228f",
+   "commit": "524aade1c8ff07da7757962ec7f90e4b4af050bc",
    "pin": "tag",
    "name": "DUB-1",
    "license": "GPL-3.0",
@@ -2332,37 +2650,37 @@
     "notes": ""
    },
    "added": "2026-11-19",
-   "updated": "2026-12-03",
+   "updated": "2026-12-07",
    "assets": {
     "android-arm64-v8a": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261203-29/libcart_dub-1.6.0-android-arm64-v8a-dd3892ff2504.so",
-     "sha256": "dd3892ff250417ebd75f41cc1fc0fccdb28e2a9388bd52ed9f55156cfdbcd428",
-     "size": 765776,
-     "sig": "5sUjlETXrZtbpBE0mqaJrjgv77zFr/RHdx3UWMRSkFofXe75CmzdC5yZWsLjSuEplMjDz0Vey8X6K/9yygR9BQ=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_dub-1.6.1-android-arm64-v8a-a2f8d0a184ab.so",
+     "sha256": "a2f8d0a184ab9d0d0c1b773d3e15459e6ec6ae6da323ed14d31a98338268cd89",
+     "size": 766864,
+     "sig": "KlX7VLnDwhTKQUcR4R/NlghjZLjUDm5EGBc0eqJ27kE4QKkXd+FY+B+r6Mhk9Q/uLMF3bo/2XuPn9+gYcrZ0Bg=="
     },
     "android-armeabi-v7a": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261203-29/libcart_dub-1.6.0-android-armeabi-v7a-d4d940d69b1d.so",
-     "sha256": "d4d940d69b1dc3b30b3a4495180d8be9187130b13e974ae1541446bbc7278ca7",
-     "size": 763704,
-     "sig": "9mOp6gu68TssTe55rMLra1Wq/2cpyezYP2HTo/Qzo5cUxlWvyyDOJVt9bYpwvqwLrG5JQfMNkA9b2iHT+erDBw=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_dub-1.6.1-android-armeabi-v7a-5f2fd7665e7a.so",
+     "sha256": "5f2fd7665e7a61c3d43d4a1c0b12d65cf624cdd7d36d15cbea99edca376f2232",
+     "size": 764584,
+     "sig": "hkGIWPbgiEKCluZChWdGNnhiHKa3XEyqhLyUv4FV7beE/FKxwaxGRhR2V0JblJpGGmueqbTCqScR+0gEkiccDQ=="
     },
     "android-x86_64": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261203-29/libcart_dub-1.6.0-android-x86_64-559e6d8fc624.so",
-     "sha256": "559e6d8fc6244cbd907ccbbf34fc3949580927786e100094c9e5c3883b8c3a77",
-     "size": 829248,
-     "sig": "JBUD0/KxjpBKZKcm+gzLY2PgbgqY2gjtIxC76pFHtkpfTqDfWh3ceFrlKs2uARQ94EHN8FGEvv/OYaIQpeQ6Cw=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_dub-1.6.1-android-x86_64-d28c8ef3a7d8.so",
+     "sha256": "d28c8ef3a7d855001a8ec785dee19e03c96f95238e220a4ed39502b97ceedec0",
+     "size": 830416,
+     "sig": "bfftemIWXCXeSVKBfhIh/PERaFTcloTuXL6n1eWZOpuxwliwUPsA6iv8JXWxP9X7s3lGzDld5FjUS8vcfzxrDQ=="
     },
     "ios-device": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261203-29/libcart_dub-1.6.0-ios-device-3ac60bd95501.a",
-     "sha256": "3ac60bd9550149382c32e4f837fa2120884966635033814feff545e7974ef6f0",
-     "size": 1000240,
-     "sig": "UOFIlTnbpz1TKyfrkFQUrZ8338o1GUSLh+4zEDaBFdVDc4nVCTJIC80Zf5g1IEWE8UKgdVfv4G8CJBgL2lQFCg=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_dub-1.6.1-ios-device-a0717a3c5aa7.a",
+     "sha256": "a0717a3c5aa7e1e75b381e1b26e727560db924fdba23b499e494228c3861658e",
+     "size": 1001768,
+     "sig": "fJXOwnfkf8GoKsKgOAbV8NiIp6qWY7OLC23993sXR9gm+B+RRV5+XN8gGKg78RxV7/8gt05gzWncF2rRY55bCQ=="
     },
     "ios-sim": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261203-29/libcart_dub-1.6.0-ios-sim-e020d978da3a.a",
-     "sha256": "e020d978da3a1e52866e1a3cd37c10717985b23e8b4acb73e7b20a62dc5ca899",
-     "size": 1001680,
-     "sig": "+4Ca9EeRswI84kyZMrEdUw1VwXiUO3bDjv57Oe75g1Cf3RcLuPlQKSuLOK4nuK7G4NAALMws5n2IZtSx1IehAQ=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_dub-1.6.1-ios-sim-be7817643473.a",
+     "sha256": "be7817643473010bfe36cbf4aad2f6305889e8cf0c4bbb99e940945f10c00359",
+     "size": 1003304,
+     "sig": "H7afyqM79YUM5Wb3AtE3B4tmEVxGPGI0MKbWRX5IvqNgNbFfZqnF/F2rX7n2+lI+flb3rfdqs+x+dHBhcTZpDA=="
     }
    }
   },
@@ -3501,9 +3819,9 @@
   },
   {
    "id": "fm1tonic",
-   "version": "1.9.8",
+   "version": "1.9.9",
    "repo": "luigirossi-music/fm1-tonic",
-   "commit": "1ab3ab6563c2e170bb979388b478708748a7bdfd",
+   "commit": "b3b8f63c0aed4f5ab25d6929e46847e2f64f59af",
    "pin": "tag",
    "name": "FM1 TONIC",
    "license": "GPL-3.0",
@@ -3514,41 +3832,41 @@
     "status": "match",
     "level_diff_db": 0.1,
     "spectrum_corr": 0.999,
-    "screen_diff": 0.2,
+    "screen_diff": 0.0,
     "notes": ""
    },
    "added": "2026-11-19",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "assets": {
     "android-arm64-v8a": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261206-32/libcart_fm1tonic-1.9.8-android-arm64-v8a-55d24218cf1e.so",
-     "sha256": "55d24218cf1e863280d8c219d5e69b9fec6cf3ccaf796fad0f3cd2455d033efe",
-     "size": 925320,
-     "sig": "JbTs59sNbTudcHqzbs0iQU41CrijO34NuowlVgAFjCbHRLZaoF8CSPCAEp/ZtCh16Ec8KkGM75zJub1YaidADw=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_fm1tonic-1.9.9-android-arm64-v8a-3c4603445893.so",
+     "sha256": "3c460344589343c3387e2c9768ac8636faa11cd78fe15a87071e6586a617037f",
+     "size": 928928,
+     "sig": "gKcJNNmophg3RKXga9QFENIoAOcKsTI8zNYnOHrxy1pPVAjS7c+FMl19hiNtMZuxCGnTjY79CmxEzJjRgBtCBQ=="
     },
     "android-armeabi-v7a": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261206-32/libcart_fm1tonic-1.9.8-android-armeabi-v7a-24ddda94e803.so",
-     "sha256": "24ddda94e803fd4230a0843fcff798c9305481dd61f16c8da800e206f4af1cf1",
-     "size": 920312,
-     "sig": "BJiYvtnJvo/hfzJU2wrZO2jI6Gi1j2k44qXnY5AADHVLU85LUEIJEYFo+VDst8t+FXwYNM4JGm0TH2iGl97mDA=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_fm1tonic-1.9.9-android-armeabi-v7a-605d4b631985.so",
+     "sha256": "605d4b63198575032fbdfe163d045082e2447e750ce57cfd211171bc519fa667",
+     "size": 924100,
+     "sig": "AI4fvM3QKR3ON9lvQVSjA9pm9wNTTKePpiq39fdSoWZuDoE8j9XazyfUfR8RSJZFRaP66cwDFTVX3SMLuEHxBQ=="
     },
     "android-x86_64": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261206-32/libcart_fm1tonic-1.9.8-android-x86_64-312908653272.so",
-     "sha256": "312908653272b210eda2260bde32c148872d96f15154782d17b1064746ee612e",
-     "size": 976728,
-     "sig": "99jbS3PDrhvqWld9HMaEB7zbHvoe9VKKuvhhi50kvm9wpyGSDcdLINAhwZm9NWaidgUsy3HVLTJr2+bmg2YTCA=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_fm1tonic-1.9.9-android-x86_64-8789fcd2368d.so",
+     "sha256": "8789fcd2368d31b415f417ba8637deb3f1d36d65e56dcd0e5a663d7f286da473",
+     "size": 980872,
+     "sig": "1Rj7Od0CUgnH0NuGobqzMzpAz6x1ekGA+AQcW+N+mIRjgXLfMVG+PRnSyQYprdjh2f4ZayGYDXUvl1B7K4WmCw=="
     },
     "ios-device": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261206-32/libcart_fm1tonic-1.9.8-ios-device-3b43b960738e.a",
-     "sha256": "3b43b960738e42ed25b9faa8ca6a651240680fe0b2b21cadc35776431294efc8",
-     "size": 1170720,
-     "sig": "h3dwZ7HRmUjeiLpRv42MnmGzQqq6BCWRuafkgjSFZF7r7gLkGs+XCdqWcGDsqr/Z7d3qsSVRlxLTmGeMXhs6BA=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_fm1tonic-1.9.9-ios-device-8f197e90d191.a",
+     "sha256": "8f197e90d1917c76468bc34b954f3c6fca07eda8d23f8b5cbfe3f1ae804993c1",
+     "size": 1177472,
+     "sig": "/7yB5vxs4trCgmXC+wsmpbbIv/J+/gm96GMTwddJzteJ7KNvsXooqm4kcrRbBmh6ake1daL63C3PqDtLprMhAg=="
     },
     "ios-sim": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261206-32/libcart_fm1tonic-1.9.8-ios-sim-9a8e242c0d68.a",
-     "sha256": "9a8e242c0d686fb04bbc207fc3048fa351e93f9bf2579938cfbbe3621113f1ba",
-     "size": 1173256,
-     "sig": "Psj3rp91y+NYw9/DoYWLy4efxbciOMcLZEjPJvXFtr1jgHUdxpCAq5Dim332YRzl9i08GxS8I+y7kgCIh3d8Cw=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_fm1tonic-1.9.9-ios-sim-29772affb309.a",
+     "sha256": "29772affb309e9734371b5b3845ea0e0f0fcc49059257c2be35375a61c4640c9",
+     "size": 1179864,
+     "sig": "a62U+fHnOHMzgHTI6sSt2AUtrbdONHvHjFH1axC6qHc6k/TiCXKFBkrzQuB5V9x9L/axCvVmryKrlRjL5YZEBg=="
     }
    }
   },
@@ -4377,6 +4695,59 @@
    }
   },
   {
+   "id": "gm1",
+   "version": "0.5.1",
+   "repo": "Bat51/gm-1",
+   "commit": "4bcdba9de13d4963009ea1470294e3bd85e7882d",
+   "pin": "tag",
+   "name": "GM-1",
+   "license": "GPL-3.0",
+   "recipe": "web",
+   "build": "clean",
+   "patches": [],
+   "parity": {
+    "status": "match",
+    "level_diff_db": -0.1,
+    "spectrum_corr": 1.0,
+    "screen_diff": 0.2,
+    "notes": ""
+   },
+   "added": "2026-12-07",
+   "updated": "2026-12-07",
+   "assets": {
+    "android-arm64-v8a": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_gm1-0.5.1-android-arm64-v8a-c5d8c81bdc2c.so",
+     "sha256": "c5d8c81bdc2ccc2f27ffd439a209fd4e90c0dff313bf2268393a048f51525013",
+     "size": 971984,
+     "sig": "yYTkkh/Auu5pwo43AtggQpjpsq1ngjS9nXlZMUqGbn0AOj5RSWWEZHKATyqln9VcI/lsvWVv59V0OErCFTPtDw=="
+    },
+    "android-armeabi-v7a": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_gm1-0.5.1-android-armeabi-v7a-353beac7d4b4.so",
+     "sha256": "353beac7d4b473d92a6e9ebd37895018efb87a1395da21164d4f7fd2225ba0cd",
+     "size": 946716,
+     "sig": "ABHmw1w8jzMpHhPPhy32dvnxPx5nCgp/8dE9yEg2s2emsESev9/N2I8ISQYHE4RzhFTmk5r05YCN38E43p/VBg=="
+    },
+    "android-x86_64": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_gm1-0.5.1-android-x86_64-fffb31e9969b.so",
+     "sha256": "fffb31e9969b7e7b3ee9d6fcbb00a27cf18f8ed68839ff8157ebb4bc294e074e",
+     "size": 977664,
+     "sig": "XsRMP8VFKH/4z9d9AaWpKeLOU/Wc9ndLQfs+WDhZNBfAdim71Tyn9DvyXO71h9WbtpEXXqP2kRZBTxx5jEwiCw=="
+    },
+    "ios-device": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_gm1-0.5.1-ios-device-edd1ab817186.a",
+     "sha256": "edd1ab817186309c19efeacc39ab3a194c2257e10fc6862d6c0ec7f09d48fa50",
+     "size": 1006104,
+     "sig": "AdvEbBNuoP+R4/xUbFaAHhHJWXzsnQY8mciONmA538jVM/q9abDAAdBdEQydecxeff5QxNUPdyU3ILxziKeQCg=="
+    },
+    "ios-sim": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_gm1-0.5.1-ios-sim-557930d73b97.a",
+     "sha256": "557930d73b9795f91ef9b6089a97178fbf8ea0297fe662169ae6a63e10cdfcea",
+     "size": 1006696,
+     "sig": "Znu+S5sXZys3xHJtvaL5v0HQV8Whf2nWQJbLhJtf0RGe4VCs94VY5u03vIG/Dk61LFSez6EhDaoBV9Y9KBtVDw=="
+    }
+   }
+  },
+  {
    "id": "golana",
    "version": "1.3",
    "repo": "Gadlele/Golana",
@@ -4831,9 +5202,9 @@
   },
   {
    "id": "ison",
-   "version": "1.1",
+   "version": "1.2",
    "repo": "Akashic-Trance-Machines/Ison",
-   "commit": "336f696a38f73e651739d87019cfdb5bc7c9fadc",
+   "commit": "7eafe9e02bfd41f6110bd67e8706f09f24d3540d",
    "pin": "tag",
    "name": "Ison",
    "license": "MPL-2.0",
@@ -4848,37 +5219,37 @@
     "notes": ""
    },
    "added": "2026-12-04",
-   "updated": "2026-12-05",
+   "updated": "2026-12-07",
    "assets": {
     "android-arm64-v8a": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261205-31/libcart_ison-1.1-android-arm64-v8a-3aba6704789d.so",
-     "sha256": "3aba6704789d3383ee9150abb3a185c4617af5b8c8e9a71e0446d9178447c944",
-     "size": 351976,
-     "sig": "bMEHKsAeQz+vG6ylISUCOQZs2qJxUaUr1rE4ChMp2jYsMoou0zU8bqXKrTXLRA3sSJQX/xLBXC3D5HIAgKwPAw=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_ison-1.2-android-arm64-v8a-04db17553502.so",
+     "sha256": "04db175535027fb9b0272d2972b9a1368c1b225b5357195d5ea118ae43d993e5",
+     "size": 352912,
+     "sig": "tIlQwgfomfYXwnsO2VyiukMGuwm8Z1wi9ODFEPaKxpUQ/w9cYYapYvKE+dK9qoDVwOivJlb9PLqt2XdDrNSlAg=="
     },
     "android-armeabi-v7a": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261205-31/libcart_ison-1.1-android-armeabi-v7a-6c73341b2b06.so",
-     "sha256": "6c73341b2b0675c94cf8bcb8bafae58e319ba0b881d191a3fa52543d1a1bdc44",
-     "size": 342036,
-     "sig": "yD8lRxc6/+KLHKPo/KU8wgAhAeTqivRYUx6DZA8vXq5lE+0A7flsAelw4AM5p5xUyZXGjKLqQx4y//u7/WeBBw=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_ison-1.2-android-armeabi-v7a-cfc1262db206.so",
+     "sha256": "cfc1262db20639db0083352448d6ae8087ae3f7f6dcf89c5250bfbe5e1b4ae40",
+     "size": 342824,
+     "sig": "6jpWcyABwFLZsfPiebYAuUlCCvuYBjl32UzZwnSnINcbbJWWsG24TzU00IPzlNWiN6DTE6gmm8Xx5SerXJZqCg=="
     },
     "android-x86_64": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261205-31/libcart_ison-1.1-android-x86_64-3c19ed07e34f.so",
-     "sha256": "3c19ed07e34f94654f7760fbf4799f21562de7dc9f9ea024fe131210cfcd01b9",
-     "size": 383792,
-     "sig": "gp1LceIqH++gbsyxSsz50AGqBqLOd9Bte9Sx4vIq3jIBLV0Z5poidblI+4iJNNdVu9E3EJRTLh5NSCQOUxaQDQ=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_ison-1.2-android-x86_64-7adabaf22949.so",
+     "sha256": "7adabaf22949a6e6163245136d7cb3ebefb01c7355d5ebe246d12f31ae2121dd",
+     "size": 384784,
+     "sig": "KI/bGfiYKIbU13s9iu3i7mFcIHHRLONLjW0uUbUrsLB7sHrP4Rj6TD6C0q3q89P3vX3qWE3UXq7+VzmhQJeKDA=="
     },
     "ios-device": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261205-31/libcart_ison-1.1-ios-device-5dc65afeb20a.a",
-     "sha256": "5dc65afeb20a1a34f56403f0426826ec4d6cc0f0440f81b413fe073da35f2d85",
-     "size": 414912,
-     "sig": "Ny2VwdaM1daxmc3DFe26CDqSYhWPmh0AyL+0FqCCsKbz01Dr+u/YSTeC0KeX3C0sy3W8yefv5KIJHswt295CAw=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_ison-1.2-ios-device-3df11727c2be.a",
+     "sha256": "3df11727c2be09c1db712a1d6d1d3f043af043921a005d9726affe6a4dbd0874",
+     "size": 415928,
+     "sig": "q3Kjdfg1LNcus/4O6PEDMDIUE7HkbOoPRYVX8F/iKrToAxGeG61tQdia/6rn+l4nJW+tMnIuMrVtZrPQE7kmAg=="
     },
     "ios-sim": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261205-31/libcart_ison-1.1-ios-sim-42e345b54468.a",
-     "sha256": "42e345b54468a5444e0060797734cc5178d693cd9f63a738154214294e319a53",
-     "size": 417208,
-     "sig": "wQOZuoqKB7VEB7zdj4qMJ9Q0nzAyzD/G3ih5xHzmFwQhsCHXoR1IZ4mRwDVE0+Ybd1102huo5RCBW5KWmA5PBg=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_ison-1.2-ios-sim-29cfa197fa68.a",
+     "sha256": "29cfa197fa688162be9784bc61b2932445d40ade2f56d973c9703280df9d1ec0",
+     "size": 418224,
+     "sig": "i0+9ARZNJZui61Oxbd5tQnBP87CQoqVDiF4xFVAIGLCEwapCa29X9Ek0srFmMbuBHJFJfLn/RG944tZ85Xl6Bg=="
     }
    }
   },
@@ -5151,9 +5522,9 @@
   },
   {
    "id": "krisjangle",
-   "version": "0.15",
+   "version": "0.16",
    "repo": "doohinkus/kris-jangle",
-   "commit": "63c26f744499ca5168500722cbc2dc807dd21c99",
+   "commit": "700f0532e3774c010838bc68fd9a189421a41082",
    "pin": "provenance",
    "name": "Kris Jangle",
    "license": "MPL-2.0",
@@ -5162,51 +5533,51 @@
    "patches": [],
    "parity": {
     "status": "match",
-    "level_diff_db": -0.1,
+    "level_diff_db": 0.1,
     "spectrum_corr": 1.0,
-    "screen_diff": 5.1,
+    "screen_diff": 0.2,
     "notes": ""
    },
    "added": "2026-11-19",
-   "updated": "2026-11-19",
+   "updated": "2026-12-07",
    "assets": {
     "android-arm64-v8a": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261119-10.1/libcart_krisjangle-0.15-android-arm64-v8a.so",
-     "sha256": "b0e35cf1ba6c2e4e6153d7c6b39b2da0026f76d777e19b76c81ee77be518b0ff",
-     "size": 715736,
-     "sig": "sFCumkQn/9MX7XjYraL9U+7hEfBN6BXC4CWN6Ztg/0w4Fk+xwMA9oB1Qnpj5qUDr34p1SuW6k3HF+/wSXc5SBA=="
-    },
-    "android-x86_64": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261119-10.1/libcart_krisjangle-0.15-android-x86_64.so",
-     "sha256": "f3f277df4789e8c154d01884a62036aecd36ad0531082568deef968270b70d2e",
-     "size": 737416,
-     "sig": "pnxDQSHz6L8k6mLOWRCSI/fQ8tastSsFUTCwUpmciFv2yqTDlWodoiE6tqa3gQsGTdiKy+jVBj5dXCppjMyzBg=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_krisjangle-0.16-android-arm64-v8a-9d66d580d14b.so",
+     "sha256": "9d66d580d14bea9b0d154dd39b47b85413b20b1ee9aa2b646ebf90a8c6444a45",
+     "size": 726232,
+     "sig": "k9BI/M14Rr1femIA2up6lXYq7UXTlVkGJDkHM7MaBQ9J4N2/jrTl9Ue5TZBzXpcLK9NJM9Xp3XqQ+wv1sWvXBA=="
     },
     "android-armeabi-v7a": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261119-10.1/libcart_krisjangle-0.15-android-armeabi-v7a.so",
-     "sha256": "9bec93b05e67d079efac85cb9684d0abb7c1e0b05b7fcb953832f97db401f919",
-     "size": 710352,
-     "sig": "0v1IckQJw0+6drCj2cbrriZcc54yy/K8U5KzFPRhg2Js5FAoeg3JeD0XKfgpwVPf2efKJxcR0QDlRTTmgfrHDg=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_krisjangle-0.16-android-armeabi-v7a-cb9c0b6c6f4a.so",
+     "sha256": "cb9c0b6c6f4a9855f551c111e8a8c478f3d4c8ceb40f3ed9cdd537b3488dbcd6",
+     "size": 722516,
+     "sig": "JZxRynPrW0nCXnZGsQbY0+KiNoAP6fuUcGJnGuydNx/t6R59stwzyhEUlXjkTlYjxSYl/hTDrUT4D3JW/BeiBA=="
+    },
+    "android-x86_64": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_krisjangle-0.16-android-x86_64-8a77ee39171d.so",
+     "sha256": "8a77ee39171d9aad854080b183af261ce4627ce0cbd900739359b4bb0d401cee",
+     "size": 751184,
+     "sig": "JzNErI3S5NwUHz6tsa/9ZSwnei4gCFK1KxdMdt343cuD4f0BRpU3fugpMCpiejfkMXnK8ywvjMyvWNgFCwIXCA=="
     },
     "ios-device": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261119-10.1/libcart_krisjangle-0.15-ios-device.a",
-     "sha256": "0daf2966494904a8d9bce7b460ebf4123449a136ffe79333f1b8aa0a0479bb12",
-     "size": 765632,
-     "sig": "CuzkWAOUZf27t5wUFV3RP95tvwonFWo0uTJLFoW205PKyIoMm3CxajKsOVrSa67t66AgCDn14zDXKNJVzMVIBw=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_krisjangle-0.16-ios-device-e7988e84d40d.a",
+     "sha256": "e7988e84d40de7aea05d9b8a9efaa1000dfcbf9fd5bae26a602859d9a676c45b",
+     "size": 784136,
+     "sig": "KbVxsiuS2yTe+L3maXPiKh0EYBLyBNbeD+g64r4mTjl9y4f2qn+ox84+CBWgz3zhMfzH4BvJ2yXQaJLMkwtuBg=="
     },
     "ios-sim": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261119-10.1/libcart_krisjangle-0.15-ios-sim.a",
-     "sha256": "2979d6333d8455ce2b9871e6053ab3da6d203e119f82fb0264e20eb4cca65203",
-     "size": 766256,
-     "sig": "9zK62YickjUjx7WOlNqE0mxFWJ+eBfwp61lo6IbigM1kn3gxiXZa3pC8MXu/3E5HyLrpZI+NltP0dTcu6IZTDQ=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_krisjangle-0.16-ios-sim-b383d3ffeaa1.a",
+     "sha256": "b383d3ffeaa17046d8cf0dba5707546275b97ee61618f67dd783bbe72b250670",
+     "size": 785048,
+     "sig": "rT4THvrc5bEfQnHyiR/CChY/nyMFQ5A6igFGp32cSlugxagus0Lb5xbh6eq/Agn7ZZNl8Axc4hIS9tvjdvcYAg=="
     }
    }
   },
   {
    "id": "loafbreaker",
-   "version": "0.9.126",
+   "version": "0.9.127",
    "repo": "FLEXOR-R/loaf-breaker",
-   "commit": "20db8ee4ff325ab60bb99b8473870dbce1ef5b29",
+   "commit": "63d8542fbc566f35d7fcb0169e9cdf033e3bddd0",
    "pin": "tag",
    "name": "LOAF BREAKER",
    "license": "MPL-2.0",
@@ -5221,37 +5592,37 @@
     "notes": "no sound from a chord or PLAY in either"
    },
    "added": "2026-11-19",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "assets": {
     "android-arm64-v8a": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261206-32/libcart_loafbreaker-0.9.126-android-arm64-v8a-ed73b2513ad2.so",
-     "sha256": "ed73b2513ad2361e1ef3870f0e4b3450b61019657e60d28c16250d2123a2a855",
-     "size": 1184728,
-     "sig": "ezjAntZHg33rtDhUx/nvixfGeEGXJx58PpzQFkOXCXFrOz00EFqJU0L0W1P97zEM8UGuKBrGyzrqGlgIoPaRBw=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_loafbreaker-0.9.127-android-arm64-v8a-c9265caeb3f3.so",
+     "sha256": "c9265caeb3f3cf072d6aa1d6dbf47352b523de8f3903d471f88bd9f73fb4415c",
+     "size": 1187280,
+     "sig": "Kt4DEDrABJwwsRaDKmzGBzfx5WozO1N9kwLBehc4vD801+T76t6h63RLVkvnuGfxQwfqknsBCHva41+mo95UCQ=="
     },
     "android-armeabi-v7a": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261206-32/libcart_loafbreaker-0.9.126-android-armeabi-v7a-8eb6ac9ab9ac.so",
-     "sha256": "8eb6ac9ab9ac4bb547eb8986c4fa3520f39a2cce84f9b76285a5dfa1d08750d2",
-     "size": 1200400,
-     "sig": "w7rOyxOEAP2bc9yn8kUmwzW7rxeFbIGhBeXVT3zdfQwNdoavhgO1eIwSLFXs0xvDBCGoYlWQfnXAUTpjMBJLCA=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_loafbreaker-0.9.127-android-armeabi-v7a-9e042ea7904c.so",
+     "sha256": "9e042ea7904c464fe2418c01412b786e2289026322b067e02dda578eda5c3ecc",
+     "size": 1203456,
+     "sig": "+FFYvpaFgZ048f6hMYJmoMO9QWfuubaapU93fB3iCLU31DkM+sf136uyv+bUVzSEQPmTnsWIMP6R5QUEVyX7Bw=="
     },
     "android-x86_64": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261206-32/libcart_loafbreaker-0.9.126-android-x86_64-7564cde9f1ca.so",
-     "sha256": "7564cde9f1caf1171630c0a4869b2785a0df1441689e484e98e84bdd5ed6844f",
-     "size": 1290688,
-     "sig": "gFSUhKjsKITgjMxRtgErgmM9oW9jECwyeA/+de93ZuGinrImJ7uT7ALDdlhauYWWPcPyELpqGag/il9GL8Z5Dg=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_loafbreaker-0.9.127-android-x86_64-d95974e2e24d.so",
+     "sha256": "d95974e2e24d159511514b06abdc7e6df82479b5cc52aa2b80ae6ae80588918f",
+     "size": 1293120,
+     "sig": "tjPxyOnReRSWeTmWdDXBEDmWFVrcpORU3YIbuY3DRYarCInrg5SkhnHUY5SJYFdzCNAZYycDz4+XZBKAcQ7cCA=="
     },
     "ios-device": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261206-32/libcart_loafbreaker-0.9.126-ios-device-a51a0f011bee.a",
-     "sha256": "a51a0f011beed5313812324eda00893a40bcfee38ee6c72abe895938e33d54b7",
-     "size": 1803024,
-     "sig": "/fEdw59Syuba0IobjysSur2hbELLvbMCgSKIcSUju+TZ/SAXB1fX1zpu8t9L/yafjLJDzxP1wMQf6Pyu6IzWDw=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_loafbreaker-0.9.127-ios-device-4d5ba53023f9.a",
+     "sha256": "4d5ba53023f9532633b0f2415c4ba0c4b3cf878ef974c6f840fe903602ec7c33",
+     "size": 1807000,
+     "sig": "XU1b/nj9SULra7m3w1fwH6ke0TKMvBNzvCbQEEL2aKWi3HksSDj5o/pYBsM7vfovhqN+S5dzNjQOIMHYSsEnDA=="
     },
     "ios-sim": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261206-32/libcart_loafbreaker-0.9.126-ios-sim-721dec35ef61.a",
-     "sha256": "721dec35ef61b9dd644d0c9c41d5145a052d33ab5acdd805f05dc2cf33f1f7e6",
-     "size": 1807400,
-     "sig": "WMdfPtCVWEZJcVkNEL1Ewp2f1zcFLG4kN7600n/ucKLnqMcjH6TRmngNjfWdHf1+Oie8gh5IzVY0Gxa8exD2Cw=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_loafbreaker-0.9.127-ios-sim-a2838aa09267.a",
+     "sha256": "a2838aa0926717c9f39936c48e32f3eb7de8a652be66801e88c365c9ee2b1e92",
+     "size": 1811192,
+     "sig": "Ixo98GukyG/4naWJQXWiPmBxOeBNwhoaotCh2eM7Yd9V9A+grunTz5cSNPbdGxqHd6vKbbUSX+iAQMiLrxviAg=="
     }
    }
   },
@@ -6973,6 +7344,59 @@
    }
   },
   {
+   "id": "perilcrosser",
+   "version": "1.0.0",
+   "repo": "PerilCrosser/perilcrosser-fm1",
+   "commit": "8a0913ef954cbfcb1e8ffc59f26d3e3a490f346b",
+   "pin": "provenance",
+   "name": "PERILCROSSER",
+   "license": "MPL-2.0",
+   "recipe": "web",
+   "build": "clean",
+   "patches": [],
+   "parity": {
+    "status": "match",
+    "level_diff_db": -0.1,
+    "spectrum_corr": 1.0,
+    "screen_diff": 0.0,
+    "notes": ""
+   },
+   "added": "2026-12-07",
+   "updated": "2026-12-07",
+   "assets": {
+    "android-arm64-v8a": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_perilcrosser-1.0.0-android-arm64-v8a-96b94869a07d.so",
+     "sha256": "96b94869a07d55b8ddf4d6247ca2e9ffe1309ad61c4d7987d4ade8f850cca7d9",
+     "size": 447344,
+     "sig": "i1Lvwsmrvb5iYM7VhLQUTjCvvOot4pt5EUP/ys5+qjP70RhdN+oG9K407J4i5KhUypTk+2q5+ZHtFcuD/BztCA=="
+    },
+    "android-armeabi-v7a": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_perilcrosser-1.0.0-android-armeabi-v7a-5fff8555f2b9.so",
+     "sha256": "5fff8555f2b970ba970f7411e0086dc06c05d34429b11992eff912f05a08a776",
+     "size": 451036,
+     "sig": "XuTH7A0oIdm74LOGgADnH88zBnIHnLYT2UINI+XKp4OnjVSxqUHmuYmvM44ZzhKLfKeD4rpiqYWz9d3OaygUCA=="
+    },
+    "android-x86_64": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_perilcrosser-1.0.0-android-x86_64-471d76bcf046.so",
+     "sha256": "471d76bcf046c9f2ec54ebd06433fbe191f1319ec1f1d839f4daf0f841e5fdef",
+     "size": 459832,
+     "sig": "dO1G2zQTbIgEJiZ+3ygyzJgksl6ELlYKe78J52MeejCFaQGxsdUY1YXtejs3+pXDWXXdrU9STt1RlBRec2VCAw=="
+    },
+    "ios-device": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_perilcrosser-1.0.0-ios-device-70d22692597c.a",
+     "sha256": "70d22692597c7b252c5577026c8b436871cd26835e10cbfbd86db2833f97da7b",
+     "size": 577896,
+     "sig": "ADvkntkiVw/PuU/5JaquHtp09MvNtu94qnz8aQAyHuYvJncpdZ8qG6FqP/lvKwnaTxz8Qxn1v4z6Sd8gb71jBQ=="
+    },
+    "ios-sim": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_perilcrosser-1.0.0-ios-sim-fd7f22a88ded.a",
+     "sha256": "fd7f22a88ded150ad8f40ab844dbdc495ab5601dae15fc8eb8f6242266aefa76",
+     "size": 582128,
+     "sig": "OW+l/vV+CJkpEzbRCdRmjonsXgIN+sI4UYtCzaZTql7TAgQ62HiiMN2NO5sKnbLyun8wqwYLIAk50BfTghEgCg=="
+    }
+   }
+  },
+  {
    "id": "petal",
    "version": "0.4.9",
    "repo": "killerboof/petal-fm1",
@@ -7333,9 +7757,9 @@
   },
   {
    "id": "r10groove",
-   "version": "0.3.11",
+   "version": "0.5.0",
    "repo": "r10makesbeats/r10.groove",
-   "commit": "c20267d66860b7c2944fa35103fcbeb02aa3d13d",
+   "commit": "d2de8f8cce07bb13f5d0f27020a4a6f458695e35",
    "pin": "provenance",
    "name": "r10.groove",
    "license": "GPL-3.0",
@@ -7343,52 +7767,52 @@
    "build": "clean",
    "patches": [],
    "parity": {
-    "status": "match",
+    "status": "silent",
     "level_diff_db": 0.0,
-    "spectrum_corr": 1.0,
-    "screen_diff": 7.0,
-    "notes": ""
+    "spectrum_corr": null,
+    "screen_diff": 7.2,
+    "notes": "no sound from a chord or PLAY in either"
    },
    "added": "2026-12-05",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "assets": {
     "android-arm64-v8a": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261206-32/libcart_r10groove-0.3.11-android-arm64-v8a-a0d930c2bd9b.so",
-     "sha256": "a0d930c2bd9b43630662319fb7240d37a0eeb1f805ddf70f27e3c35e3785dfdc",
-     "size": 1254440,
-     "sig": "0LzlUoO+P1PqsFIZDjhic++RtR7gD/u0qHGDPQXWfqpgJJ3LB/BpB2ufJujzVduZo2YoGfh9i6H3vv+GtfrkAg=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_r10groove-0.5.0-android-arm64-v8a-1cc2ace474d1.so",
+     "sha256": "1cc2ace474d1448bf03dbe4c4ed4ca5c3098e86ac8b1fd882e641687176cb91f",
+     "size": 1371144,
+     "sig": "k+1SMg0Ui6w5ihPo1oOOd4pUEIZRLTeSwRw6c9m9f8JuaEBhpBVRuhn95NF5c2ZLrYWWBIAo2zFebMXBRbr3AA=="
     },
     "android-armeabi-v7a": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261206-32/libcart_r10groove-0.3.11-android-armeabi-v7a-70f519b6ac3c.so",
-     "sha256": "70f519b6ac3c8f678c28d1c6c4fec92c6257bd3c64aea84fd918eb7838709a37",
-     "size": 1165360,
-     "sig": "b8cR1NjJL4pc2aXCatKvAoomS+gX8QHRaXvZeoum8OTb/G3Bay93VT3H9JYlYrkUgo0tydW814okHLNlJWHIAA=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_r10groove-0.5.0-android-armeabi-v7a-7a08a9c47fc3.so",
+     "sha256": "7a08a9c47fc3b666b621c4145b1eb37110c880fff898f2c10b0acc72b7589235",
+     "size": 1269784,
+     "sig": "EETpV7Xo+pfSLxUk0S/0Fr72sqlhuUurwbsYNalSbNMxUi+bV0Ufz17cUB/uZvMsaHR8JqV5XCQe9RjK3swlDg=="
     },
     "android-x86_64": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261206-32/libcart_r10groove-0.3.11-android-x86_64-d1966fa659f0.so",
-     "sha256": "d1966fa659f07cfb7329d0ce53c0fba9d6aec988ce1f2547121089558de60b63",
-     "size": 1400024,
-     "sig": "hpOn/PF/AgyLwKXTk0oLoFt7GRuCHDAvnwJFiBSq+w40d/oRLcffF31Qj4HX+3HmK5DgIHvpok18HOa78vBgCw=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_r10groove-0.5.0-android-x86_64-916a6251a23e.so",
+     "sha256": "916a6251a23e9e0e3c38d3a3001521593f381ebfcad38f3d748a3697307eb50c",
+     "size": 1528312,
+     "sig": "81V/N7D9Nla2W+2N82+Be13eWv7HODjWDEMS/w/2QoCJ+DDAY+yLPO++P+RC0z82hyZI78TxiE6gvRq7pZxEBA=="
     },
     "ios-device": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261206-32/libcart_r10groove-0.3.11-ios-device-333e6b1876be.a",
-     "sha256": "333e6b1876be4cb5d59208f045257ee4a4ebbe21bf221e874f2e1646f9177668",
-     "size": 1413496,
-     "sig": "m2pbPjtmXNrClB7bz7Psjx71SREsrQIstpUDKQX64XPHuvhoJrdIhJ3aDlRRdRq5WwJRb7btBLfu1clHaEO3CQ=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_r10groove-0.5.0-ios-device-c02af1c0da9d.a",
+     "sha256": "c02af1c0da9dba2107b0b25ee8e601b6f036daf5c7298a8d524d76da6d84bba1",
+     "size": 1540984,
+     "sig": "jAv3/0KB9hC0NCaWR8N7alw4IsR44DMZclowcNr3gWynNoPjTxA0F4U+k6kZDhMc1HXsI+znwatuLn+44GsMBQ=="
     },
     "ios-sim": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261206-32/libcart_r10groove-0.3.11-ios-sim-f1bceca57359.a",
-     "sha256": "f1bceca573594620b552eb56caddca70761e053a22aba771a7b6ed2b01825cb6",
-     "size": 1417200,
-     "sig": "w92s+lyDn5MTtLLXw1NECwi27G7Hw1idFzW4MfxsCU9neMCfqocXkb9c6vj6nYYTBzd8TDvkLh19DtosIVgNBw=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_r10groove-0.5.0-ios-sim-7471134ab1e2.a",
+     "sha256": "7471134ab1e250be8a1862d84701f8862485548a967cb6b36f9a3af5f18ab9e9",
+     "size": 1545272,
+     "sig": "z6MVKI31iDQBvCldKdoHhcufRkxnh4+UZ7lznkTOyFXMUb1jM/qVjEii+RTFC+9yv3ivo0/c3GPGSJPislcuCw=="
     }
    }
   },
   {
    "id": "rainbow",
-   "version": "1.1.5-rb7",
+   "version": "1.1.5-rb8",
    "repo": "joshbartlettband-web/felucca-rainbow",
-   "commit": "5113403e2356de48fc423778b992a78cba2679e7",
+   "commit": "1bd5467e50421d90e274c40ac26c295a39cc71ee",
    "pin": "head",
    "name": "Rainbow Mode",
    "license": "GPL-3.0",
@@ -7399,41 +7823,41 @@
     "status": "match",
     "level_diff_db": 0.1,
     "spectrum_corr": 1.0,
-    "screen_diff": 6.4,
+    "screen_diff": 3.3,
     "notes": ""
    },
    "added": "2026-11-19",
-   "updated": "2026-12-04",
+   "updated": "2026-12-07",
    "assets": {
     "android-arm64-v8a": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261204-30/libcart_rainbow-1.1.5-rb7-android-arm64-v8a-1746f6ef0b95.so",
-     "sha256": "1746f6ef0b955f9be3228ab653a683602a8351e733194fb9823b30d0a4430b27",
-     "size": 1071960,
-     "sig": "0GkgCYalCHnrk4vXYm/MYx/3olO/3sSMUNWzGLPpQL9JAJ1UL0/LIDKmSqGlQ8fbecAVY3cBpZkwmQ+O4VtaCA=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_rainbow-1.1.5-rb8-android-arm64-v8a-eb1168365770.so",
+     "sha256": "eb1168365770766250ff65e41bfdf57ae6935fc78ea8b7a0c228c926c457c0a1",
+     "size": 1073944,
+     "sig": "x3eK0l/aYEXwGbzzwJ0NtDWqp4dNucBVnkKOQuK1iAsKzVHfOFeOoDN2LhipAgEFisFw4ThFpWexqhzABSHJAw=="
     },
     "android-armeabi-v7a": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261204-30/libcart_rainbow-1.1.5-rb7-android-armeabi-v7a-4a978dde6c8c.so",
-     "sha256": "4a978dde6c8c8472e5a64af433ac7ea5af149dea3855ad6bc5ac6cb7229c9e40",
-     "size": 1038188,
-     "sig": "3V3by09jcFYv+Xsd/wFEc6vHCGcxaVXB9G084ucZV9OJ2Uc1W4JVPK+v5YQgt8ZLCNau7ocPIw6zt4kLup36AQ=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_rainbow-1.1.5-rb8-android-armeabi-v7a-b51b7cbb6537.so",
+     "sha256": "b51b7cbb6537aae9aed8ec3a63b4379c45722281fb1f5cc700d00d744fbb72a0",
+     "size": 1040172,
+     "sig": "3Il6iZxpqt+9ysEboxeJOP8Zr/pdJpIjiRLBkX3T9P8H91nCUsb+60mu/Xy8F9uYiI/yM+xgofZ1okwJ1neaCw=="
     },
     "android-x86_64": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261204-30/libcart_rainbow-1.1.5-rb7-android-x86_64-f7cf11cd837c.so",
-     "sha256": "f7cf11cd837c5e31daa900348ac362cdddce87732cd1ec0bd7b861a7bd927c67",
-     "size": 1141040,
-     "sig": "ss9UVInz2eMjrpM5KObuR+By40TCn1f8wNc/yoXAC4jAg5cEiJ3QDZ7uCXrpX/Ff2mQPO9azjfE0PVpHCjA4BQ=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_rainbow-1.1.5-rb8-android-x86_64-64b5ff4a20f8.so",
+     "sha256": "64b5ff4a20f89f4b7bc965cf02d70a5446bba0980b571cb3528b1d8a1d511b43",
+     "size": 1143408,
+     "sig": "58H8m++2h5V2jKnkr1CwPTyXpUaGf7fJLoHxKf56sHBg0Y9otokuloq35QeAfqJMwr4oXdbJeb/bI5YbiboOAA=="
     },
     "ios-device": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261204-30/libcart_rainbow-1.1.5-rb7-ios-device-f631ec4fa29c.a",
-     "sha256": "f631ec4fa29c5bc46f6e987ae4e1df81e65a34ead989e760fce12985f3f800d7",
-     "size": 1384784,
-     "sig": "qohtnR+QK+CE29h0yw5tZlFMR6uyNt6Au82yz8+Jx8O3nW9fYr+HoLS/toS9Eis9MhJGe+j8ccT1kSw3j4QAAg=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_rainbow-1.1.5-rb8-ios-device-9aa3ae635764.a",
+     "sha256": "9aa3ae635764df5567a6abfacef8599e660362983307282d8a6c277b63969c74",
+     "size": 1388080,
+     "sig": "pEqGelx2V/TVvJBnuGFKCX9fTJMpy4WPMBpnyfZfnMtLbP/JhK06ZPY7OPN1uL06T50DXQVZ+U7GO0w8+bdWAg=="
     },
     "ios-sim": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261204-30/libcart_rainbow-1.1.5-rb7-ios-sim-5aea42996a53.a",
-     "sha256": "5aea42996a53a0c04f46622359d56d38b9d91b6d8ea7185b614f2ed7252f0ea8",
-     "size": 1396416,
-     "sig": "oYq8z5V8dqOekdeUgJuNF4oZKT4QVTIS7bGTbInxlwTWak1hlOX+MVZJJYMRGHnXy/zREaQndowDqa5kAuJLCA=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_rainbow-1.1.5-rb8-ios-sim-13fdafc29eb8.a",
+     "sha256": "13fdafc29eb8dde5e1928041b7d778c653f2f2765294e854c77d881c40aa8f7f",
+     "size": 1399816,
+     "sig": "rbpWAu1EJkmiAcd+qpAcaRgSE5X/Shrcyez0epbOS5YSXCS3m+XXn7eGWoybi2rufQDTGuIqfTgJmVerYCNPBw=="
     }
    }
   },
@@ -7646,6 +8070,59 @@
      "sha256": "253914d300f5fe6861123cc74bcb214003a7fd535ae7799b27cbb8b1bac73e15",
      "size": 543904,
      "sig": "ARfo4rqJk5fg8IxWeZ6ZKW78Eqt2Q9q17/GaxYe2CFyPJfVuycOu0HsDGRzX7YdLQ3zPB4wyAPwsK7ClbwNnBA=="
+    }
+   }
+  },
+  {
+   "id": "rickwright",
+   "version": "0.15",
+   "repo": "rodrigoalbanovfx/rick-wright",
+   "commit": "398787c93a3d95e982bb7fc19e80456c2bfbe7c4",
+   "pin": "tag",
+   "name": "Rick Wright",
+   "license": "GPL-3.0",
+   "recipe": "dinghy",
+   "build": "clean",
+   "patches": [],
+   "parity": {
+    "status": "match",
+    "level_diff_db": 6.1,
+    "spectrum_corr": 1.0,
+    "screen_diff": 0.2,
+    "notes": ""
+   },
+   "added": "2026-12-07",
+   "updated": "2026-12-07",
+   "assets": {
+    "android-arm64-v8a": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_rickwright-0.15-android-arm64-v8a-c6adfb604d13.so",
+     "sha256": "c6adfb604d134c186931bfe04c4a560c6e81b1f6523ab44715608cbc66b4948a",
+     "size": 615280,
+     "sig": "YcIQXGPb1DqX1zzXSsRMom617dcT4/3vnjsWEM9FfySxgqhXoUQH3pUEHjZ8uyeTILDLwRRa8EqgGBfWqMQdAg=="
+    },
+    "android-armeabi-v7a": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_rickwright-0.15-android-armeabi-v7a-a215947a31df.so",
+     "sha256": "a215947a31dfdc33c25698ae85ea45638e8b7be2c6cdb33e341a6ec5f04b50c7",
+     "size": 631940,
+     "sig": "lXaMlbELxhY1I1sBKcLVoOFYTDb7xNQyT8xYHZCy02msY4gdpwamKGN7HhuHETiQuEyxGLLj31EsKaMt4hXAAw=="
+    },
+    "android-x86_64": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_rickwright-0.15-android-x86_64-9f4a3f466f5e.so",
+     "sha256": "9f4a3f466f5ec0d494f136fa464f55ac36e13367a18f69e52c86c8ed1956c989",
+     "size": 647816,
+     "sig": "jiHlqXzHMqOg8Gar4C8//pr5qJ/0Lk4R+iWQkp08Tn80WiIbsZtzESGy9y07a8aYBFQQtt1FuArtxeGgwnY/Bw=="
+    },
+    "ios-device": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_rickwright-0.15-ios-device-9e9f8c68fe77.a",
+     "sha256": "9e9f8c68fe7707cf01c1d2414605ddbfbfb5e74df35e5c7bde54a0c867d56939",
+     "size": 400888,
+     "sig": "EH8pIrd43X4wFLD0jPBRmePTeyxkLwQo1Hh/4ITV8GcuAtdwdjmNQ/u/VdVwWLXpXVITLTIfAjN32hI3hb/EBw=="
+    },
+    "ios-sim": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_rickwright-0.15-ios-sim-efd0080ea67d.a",
+     "sha256": "efd0080ea67db90e71b014f0d0807a6386fce31575c50dbff5d3df3068376799",
+     "size": 402776,
+     "sig": "9BY2jIoPo/GT8vhCvaovcnrLGI0SsZEQCYYuGdBuQJR33Qkc0aM+5RGUluSoa2719KCJroNgRPYXHqoI+RMhCA=="
     }
    }
   },
@@ -8463,9 +8940,9 @@
   },
   {
    "id": "strangersynth",
-   "version": "0.8.0",
+   "version": "0.10.0",
    "repo": "swtdr34mz-afk/STRANGER_SYNTH",
-   "commit": "6588251d25a47b35808b2be1fc83b9b6097f8ae1",
+   "commit": "e9530fdcb332306cf14a4eb6edd6a062980c1898",
    "pin": "tag",
    "name": "STRANGER SYNTH",
    "license": "MPL-2.0",
@@ -8474,43 +8951,43 @@
    "patches": [],
    "parity": {
     "status": "match",
-    "level_diff_db": 0.2,
-    "spectrum_corr": 0.998,
-    "screen_diff": 9.7,
+    "level_diff_db": 0.1,
+    "spectrum_corr": 0.997,
+    "screen_diff": 10.8,
     "notes": ""
    },
    "added": "2026-11-23",
-   "updated": "2026-11-25",
+   "updated": "2026-12-07",
    "assets": {
     "android-arm64-v8a": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261125-21/libcart_strangersynth-0.8.0-android-arm64-v8a-cd14c98b7539.so",
-     "sha256": "cd14c98b753987d90dfd2a611a7b4655c15467f77acab64dae0320b5018c7e07",
-     "size": 385808,
-     "sig": "/Nxcl0NA95r6npXgQR9dad1Mqg5WZH/BrjKjh7P+YNdR5AbE44prKAp7NQhq/5zCMIoUtfa8Vbso/j0iXGz6Aw=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_strangersynth-0.10.0-android-arm64-v8a-517a8d76fed8.so",
+     "sha256": "517a8d76fed832192d05d34fd1963d222f4642c901115e01c26fa3c66fa5baef",
+     "size": 392080,
+     "sig": "ocbicCYEwewiHeJWUEHrqAbwbwnYVK90kfE/7d1eT1vC76ysmnbWTTBQ03+02dOt7ceZcFLLX9hPzGEflh28Cg=="
     },
     "android-armeabi-v7a": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261125-21/libcart_strangersynth-0.8.0-android-armeabi-v7a-cc6f60fc51be.so",
-     "sha256": "cc6f60fc51be8530a6e4187da4a6f8005fbca6f0f9ba626eb0c172a7fc7d9b1e",
-     "size": 382636,
-     "sig": "kbS5CyCEMl6kAINMM1p/gqPP/r6C/7ji3aWxGgSV2FFeLSfosjf5vPRC5z+lg4k/1w91I0j+BRCkl83rWK7/AA=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_strangersynth-0.10.0-android-armeabi-v7a-5e04dd35e351.so",
+     "sha256": "5e04dd35e351d6ce21621c59f1d30597487e70a71d11aa6068e2f61260b83ff4",
+     "size": 387340,
+     "sig": "T5Xw+J/0esTnRh5A97+vMP2/K0jINIvZ8KolWh9T/zy/9hhVnxTvf5fhPZgXftZY4eIZYQEuqPESbV5RW0DMDA=="
     },
     "android-x86_64": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261125-21/libcart_strangersynth-0.8.0-android-x86_64-4f1507276603.so",
-     "sha256": "4f1507276603fe1631c087509866766826aec56cb49513c81f460c205ae6e068",
-     "size": 432344,
-     "sig": "1tAKTVlTVvklsN3mVvMMUPHcJGd3OMdxp+n6lxygiU30QpBe1IrR4KcshETn+fg2buOkY8oGCoA+gJSLRM0cBw=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_strangersynth-0.10.0-android-x86_64-fbfc183b60b7.so",
+     "sha256": "fbfc183b60b762e251e85b52c215e04eb85c709261e1d2030be2362b49ff2d70",
+     "size": 438728,
+     "sig": "iQGrtz8A82OSfqoArGzprX0qVRonw3dUpJL2/Ztw9vGS7hQdmPqIl67SkbDD7v3HAbj3F/pxJE0OLNw3GvUSAA=="
     },
     "ios-device": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261125-21/libcart_strangersynth-0.8.0-ios-device-40d056717206.a",
-     "sha256": "40d0567172063356d42b10a0c2e7feb780b3a03cc97e48c4c83bce77fc8a88b7",
-     "size": 468560,
-     "sig": "bZQ2j24McRW/rNhEHd+ScnfgCQyjL6L7zMeft9LdE47k/uf4NTnsaGksz/PRvwVEzf1Fa+XYQBZ9s13DYFSQBg=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_strangersynth-0.10.0-ios-device-c6130b187619.a",
+     "sha256": "c6130b1876191067d6eac5ce1265ccd1eec1e42475c10cf3b2124bcdfa30068a",
+     "size": 477376,
+     "sig": "LS27vB80NEtqiaDc71LgCGs9kS1MXtejgIo3+kfDjTJPaeuiRnaA8cfr1jY8vOyO4P2sXoRSqJ31Ko7zRX/RCA=="
     },
     "ios-sim": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261125-21/libcart_strangersynth-0.8.0-ios-sim-5793bdd0f2ef.a",
-     "sha256": "5793bdd0f2ef66a1f4bae52130196b8364d67e80a146271accc7d6f4d34f2e7d",
-     "size": 473200,
-     "sig": "zqWZ+EaKV98KZ4p5U9Bo2ehAEje1eHB1rznAq+bMUqY8lp2AkbhcT6gQD/CGPEH8RLZ9johGEZNNln8s3+xZBw=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_strangersynth-0.10.0-ios-sim-9c57ad365694.a",
+     "sha256": "9c57ad365694ed2bf7b26c8f3e9a62730b9f97e2a59b229254bfd4626e45d401",
+     "size": 482024,
+     "sig": "Jlff+gLmU2/hpcSoo5YXg7CPj9CfkStFUFbxDXnZ75wZUqy7XY6ue5R2OE1CdiyxYZ1n+NsvXFjTFDotvs0qCg=="
     }
    }
   },
@@ -8622,9 +9099,9 @@
   },
   {
    "id": "tomba1",
-   "version": "1.1",
+   "version": "1.2.2",
    "repo": "pour-over/tomba-fm1",
-   "commit": "bf04984ac37fcc335a6832d660a1ec5afae93b49",
+   "commit": "f1f5d3447b15ef74ad6d6eb9f7fb006133ad1aa2",
    "pin": "tag",
    "name": "TOMBA-1",
    "license": "MPL-2.0",
@@ -8632,44 +9109,44 @@
    "build": "clean",
    "patches": [],
    "parity": {
-    "status": "match",
-    "level_diff_db": -0.8,
-    "spectrum_corr": 0.941,
+    "status": "silent",
+    "level_diff_db": 0.0,
+    "spectrum_corr": null,
     "screen_diff": 0.3,
-    "notes": ""
+    "notes": "no sound from a chord or PLAY in either"
    },
    "added": "2026-12-06",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "assets": {
     "android-arm64-v8a": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261206-32/libcart_tomba1-1.1-android-arm64-v8a-601a7c3df39d.so",
-     "sha256": "601a7c3df39d2d1a8c667b7efdd3bc0fecd29f6f8e1c0ff5628466cfed870042",
-     "size": 327456,
-     "sig": "HKKjo/GV1mhN70VrP+P4DxWyOifwEXnaD7rjypwz9vruEF4IuAmd3E7JAywkZ5Y3UfWgAjwQv0e5v1xkq1zBBA=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_tomba1-1.2.2-android-arm64-v8a-a374c8f0afa3.so",
+     "sha256": "a374c8f0afa3fa247ca438c77ec4e7c0144d65faba39bcd0a303d6ee53231704",
+     "size": 330440,
+     "sig": "jGqCnQOU1T1PWdKTIekqSIi/WVdRybc9TEJ7KCEDfYX3H9BvkHJeXGlVtrOJYqrf5eHqGg4jWRPqixmyMCSCCQ=="
     },
     "android-armeabi-v7a": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261206-32/libcart_tomba1-1.1-android-armeabi-v7a-4e3099507d80.so",
-     "sha256": "4e3099507d80e09d40422a06504d41bb3e7dc4181195c5afc8ad3bf7eae941c2",
-     "size": 325984,
-     "sig": "2BMiLau7OOlDkHoKat1sjbuIwppumfNcUPitr8vPwuroFO4+SunKztur8QpZVg9B/JOY6wNL9qhRxF7dkzHNBw=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_tomba1-1.2.2-android-armeabi-v7a-7f4ebd8de410.so",
+     "sha256": "7f4ebd8de410e84bdd42064e0457e0f36059a0c7e1ecb43c1d9c2b9e10ea2bdf",
+     "size": 329244,
+     "sig": "wmvO7258X6Y9b2w/zg1O+xsveTVmrlWREyhPNvDPhSyj6cvXzXrSfNRlCJ6YEYcJ4puE3ifSY2qfymbGiYjSAQ=="
     },
     "android-x86_64": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261206-32/libcart_tomba1-1.1-android-x86_64-6a7874b39ef2.so",
-     "sha256": "6a7874b39ef2de4f4809679b2a0f40cd92862de40125a3859c54b7acf3474441",
-     "size": 345400,
-     "sig": "wdiDvpVRNys8IvnbZ7gwAOY+PQxYOBFQ2JAsd/K+I8Q4Jign6em67+04+dzA9w4pGvJzVModQx9rpc/9uJwuCQ=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_tomba1-1.2.2-android-x86_64-f4b33056d71d.so",
+     "sha256": "f4b33056d71dea72db914716679baae139ea32be822f0df45d8d1c05a08b0508",
+     "size": 348544,
+     "sig": "KxVbkajBr13vMdwtRayw72oLyMj/x+6oXtySJhFiHzZTijNDkEH/mOacu2BVLrbmHOHsIem6G/w338/erjvfBQ=="
     },
     "ios-device": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261206-32/libcart_tomba1-1.1-ios-device-10f424726709.a",
-     "sha256": "10f42472670954dea728a49941e07b03d610c12af79f13daaa372544db091a6e",
-     "size": 401208,
-     "sig": "HXJFsIBGOF2nQmBqsZXofQ+HKKgc1P7sxFXcBmsn6BcpwBQFlqlpLHCJ6ElMm1qgYmzCdRGGxsdjX6p8vzGrDg=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_tomba1-1.2.2-ios-device-d39d0cdf0296.a",
+     "sha256": "d39d0cdf02965b0947040310a527d490d49ecdc9a3cdac88585150c6649d4625",
+     "size": 407504,
+     "sig": "/0i+htgDTZeUeQlKAobRwWev1aisBm518moLBeg8q1q6ARD108/qSqYD3iWuohrPQgl7volbJet8WtS4JkdKAw=="
     },
     "ios-sim": {
-     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261206-32/libcart_tomba1-1.1-ios-sim-71d8f3832638.a",
-     "sha256": "71d8f38326381aec5a7e4c61bd6bd9b91d8ed39e4ebea0082f8bd0d889c76a29",
-     "size": 401000,
-     "sig": "rwk1R1nWJ3F0FEP2Iyi6T0lgNlTqkUIII/09yODAb96Pi954PFsJ328WXxZ+tKYdeOga0s84WeCOu1WemieyBw=="
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_tomba1-1.2.2-ios-sim-4714d836255f.a",
+     "sha256": "4714d836255f5e9d9821d7f850a166a53b0f5df459311c409c9df8f64297060e",
+     "size": 407400,
+     "sig": "cVZjqe+cJJcAfI7js3ZdePcy0cqvEabbBoLP2psEuYd20c5vv8UQ1CR2F1kN6+L9va1Bu86MthIhNZoiWsIEAQ=="
     }
    }
   },
@@ -8829,6 +9306,59 @@
      "sha256": "a58e28c7af1ca82d4b6f9097c540df2be3a9280ed3eee1e4bd1661577695a4de",
      "size": 1071664,
      "sig": "xkpfKu7cEikviccd+fuzrstpMAuuP+VGDnwVgXPd0zQmufOhHDwz7+l9LBmpGbFl47MCCwp//qnLRcfFYbkqCA=="
+    }
+   }
+  },
+  {
+   "id": "twirl",
+   "version": "0.1",
+   "repo": "euskali/FM1-TWIRL",
+   "commit": "5f40f16affd9847ed3e5e021536c6b2d277ef814",
+   "pin": "provenance",
+   "name": "Twirl",
+   "license": "GPL-3.0",
+   "recipe": "dinghy",
+   "build": "clean",
+   "patches": [],
+   "parity": {
+    "status": "match",
+    "level_diff_db": 6.1,
+    "spectrum_corr": 1.0,
+    "screen_diff": 1.2,
+    "notes": ""
+   },
+   "added": "2026-12-07",
+   "updated": "2026-12-07",
+   "assets": {
+    "android-arm64-v8a": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_twirl-0.1-android-arm64-v8a-a0d81cdff91d.so",
+     "sha256": "a0d81cdff91d04c81f84ccbe1488b10d99bfec6b253cce8db9564eaf29320f2e",
+     "size": 251840,
+     "sig": "wCUNcju3RSKhOA4XEfQtjRLGvCfJS6po+ZPjdAupw4k2pa3QHxBG6JzefGAdT/AoPiehj67FqX6Xxgpp5f+PCg=="
+    },
+    "android-armeabi-v7a": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_twirl-0.1-android-armeabi-v7a-da022c3a1fc3.so",
+     "sha256": "da022c3a1fc35cac898fb03cce1ecd221174f1673785571ea3805819f47f706d",
+     "size": 254976,
+     "sig": "KB1J1hRtJHhla4uVOT1NyEncjUkF5EUOhPO6pwVf91fXgwNX+P89WB8kXr8E48fSHH0MFiTUrGt9Vl+G25A6Bg=="
+    },
+    "android-x86_64": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_twirl-0.1-android-x86_64-0b8605db0088.so",
+     "sha256": "0b8605db0088bc3d399fe26324a109715e62cc74c042dcd6bcaefc85d5c44faf",
+     "size": 266552,
+     "sig": "czpW2pkLmaZnv4Z9tN7Daknn80D+Pg++mQ2wLhzEVkQ0RsvHUDZLsnoeG+J80IlzRGoTb+RlxOyMXEl0j+2PBA=="
+    },
+    "ios-device": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_twirl-0.1-ios-device-1f1fc2389eb6.a",
+     "sha256": "1f1fc2389eb699756cb783b68dfebd5026a6dbeae7101e78eec53c1b01e1aad0",
+     "size": 189760,
+     "sig": "jWJbuTFw1WaYzmsqosOKCLko+N4xSrDrjGWsdb9Ww6SVBKzR1AFjjwG/Fh9tH9rMRjoWD/KmEoNPixhEMpE3Dg=="
+    },
+    "ios-sim": {
+     "url": "https://github.com/GenericJam/fmutate-cartridges/releases/download/build-20261207-33/libcart_twirl-0.1-ios-sim-c26375efe08e.a",
+     "sha256": "c26375efe08e1abfbe8c3415ee838918dd2063c6aeeb365063fd96f49696cb20",
+     "size": 192648,
+     "sig": "YkvLYs2hMxN25WRCwS7moe0thVi5PepUSSDulGy3TDHLvPJ5YpB0iyqnXoN1gm/IYFoiJWveVrMfLI4cUpfqAQ=="
     }
    }
   },
@@ -9451,13 +9981,13 @@
   },
   {
    "id": "afterimages",
-   "version": "3.10",
+   "version": "3.11",
    "repo": "TheGrizard/After-Images",
-   "commit": "aaebada4e4312be72038dd4db0afa24a90e0cbcf",
+   "commit": "3ff4281a4aac2debd2c9103f90bb3b7e5d51ef92",
    "pin": "provenance",
    "check": "diverges",
-   "reason": "screen chord 23.6; screen play 16.5",
-   "date": "2026-11-29"
+   "reason": "screen boot 13.4; screen chord 23.6; screen play 16.6",
+   "date": "2026-12-07"
   },
   {
    "id": "aisling",
@@ -9631,13 +10161,13 @@
   },
   {
    "id": "barkep",
-   "version": "20261201.1",
+   "version": "20261206.0",
    "repo": "areichow/bark-ep",
-   "commit": "1c65b14c4bf1368367d97baf936315c821c66329",
+   "commit": "89acc7db8b3c5c9221c70f82678fb56048cd0dfb",
    "pin": "tag",
    "check": "no-ref",
    "reason": "emulator silent in the chord and PLAY; screen boot 17.9; screen chord 17.9; screen play 17.9",
-   "date": "2026-12-05"
+   "date": "2026-12-07"
   },
   {
    "id": "basssomething2",
@@ -9708,6 +10238,16 @@
    "check": "unchecked",
    "reason": "no check ran",
    "date": "2026-12-04"
+  },
+  {
+   "id": "bigscreenclassical",
+   "version": "1.2.0",
+   "repo": "pfkellogg/fm1-classical",
+   "commit": "7132de1a62de40828565e951d98cd8cd043b0eb0",
+   "pin": "tag",
+   "check": "diverges",
+   "reason": "level -3.7 dB (play)",
+   "date": "2026-12-07"
   },
   {
    "id": "blop",
@@ -9890,6 +10430,16 @@
    "date": "2026-11-19"
   },
   {
+   "id": "coldcase",
+   "version": "1.0",
+   "repo": "saulofilho/cold-case-fm1",
+   "commit": "e2b7fc28a9a3eb3c88db304029448999fa27f56c",
+   "pin": "tag",
+   "check": "diverges",
+   "reason": "level +6.0 dB (play)",
+   "date": "2026-12-07"
+  },
+  {
    "id": "cord",
    "version": "1.0.3",
    "repo": "chasedeanda/cord-fm1",
@@ -9961,13 +10511,13 @@
   },
   {
    "id": "desertisland",
-   "version": "1.0-beta1",
+   "version": "1.0-beta2",
    "repo": "kgillis1992/desert-island",
-   "commit": "58528e2007c9867eef739d35d53c70b5c8b7842b",
+   "commit": "43131327783e13e800eb17f6b91badb119bafd25",
    "pin": "provenance",
    "check": "unchecked",
    "reason": "no check ran",
-   "date": "2026-12-03"
+   "date": "2026-12-07"
   },
   {
    "id": "dfdacidengine",
@@ -9991,13 +10541,13 @@
   },
   {
    "id": "dp3oyb",
-   "version": "1.1.6",
+   "version": "1.1.8",
    "repo": "DP3OYB/DP3OYB",
-   "commit": "45669e8211ef85ed30c543b0d55f786de62ba57d",
+   "commit": "2335493ec1c126d1ac63b0b6c3b44c515be1810d",
    "pin": "tag",
    "check": "unchecked",
    "reason": "no check ran",
-   "date": "2026-12-06"
+   "date": "2026-12-07"
   },
   {
    "id": "drumtonic",
@@ -10021,23 +10571,23 @@
   },
   {
    "id": "dubplate",
-   "version": "0.9.1",
+   "version": "0.9.2",
    "repo": "KyleWerle/DUBPLATE",
-   "commit": "46f8c60eaa3168b4378c4530cab73c6ec9c9d48c",
+   "commit": "2c3efd3fa4d8f08d859658d8f4b5ff727fad7853",
    "pin": "tag",
    "check": "diverges",
-   "reason": "screen boot 20.0; screen chord 20.4; screen play 21.5; level -3.9 dB (play); spectrum r=0.725 (play)",
-   "date": "2026-12-04"
+   "reason": "screen boot 18.7; screen chord 19.1; screen play 20.0; spectrum r=0.762 (play)",
+   "date": "2026-12-07"
   },
   {
    "id": "duell",
-   "version": "1.5.4",
+   "version": "1.5.6",
    "repo": "oscillr/DUELL",
-   "commit": "89d6900c742accb631c48c09d0694cb70c704e0e",
+   "commit": "22c5c584e6f57c94d30dbaf534e0e1bc15a94c96",
    "pin": "provenance",
    "check": "diverges",
-   "reason": "spectrum r=0.505 (chord)",
-   "date": "2026-12-06"
+   "reason": "spectrum r=0.504 (chord)",
+   "date": "2026-12-07"
   },
   {
    "id": "echofield",
@@ -10161,13 +10711,13 @@
   },
   {
    "id": "fm1dock",
-   "version": "1.0.1",
+   "version": "1.1.0",
    "repo": "joakimeriksson/fm1-dock",
-   "commit": "53e16c31d95a8c35420a9ba7599eebdfa2bde193",
+   "commit": "6cc3f057818af3d366309d9647babc0abfb0b4d0",
    "pin": "provenance",
    "check": "unchecked",
    "reason": "no check ran",
-   "date": "2026-11-28"
+   "date": "2026-12-07"
   },
   {
    "id": "fm1gm",
@@ -10311,13 +10861,13 @@
   },
   {
    "id": "freitakt",
-   "version": "1.0.1",
+   "version": "1.0.3",
    "repo": "StripedBear/freitakt",
-   "commit": "7dd71b3dee1a5daf769da01485a5fe2ba5b670c1",
+   "commit": "34f2c793f628c89908cc8cbfa35a1ffc5effbe67",
    "pin": "tag",
    "check": "unchecked",
    "reason": "no check ran",
-   "date": "2026-11-26"
+   "date": "2026-12-07"
   },
   {
    "id": "frodhes",
@@ -10520,6 +11070,16 @@
    "date": "2026-11-19"
   },
   {
+   "id": "jekyllhyde",
+   "version": "1.0.1",
+   "repo": "Wonderboy100/jekyll-hyde",
+   "commit": "aab7ee124a007e0afbd53e7e141f4a82e0706a94",
+   "pin": "tag",
+   "check": "unchecked",
+   "reason": "no check ran",
+   "date": "2026-12-07"
+  },
+  {
    "id": "jiant",
    "version": "V10.8.82",
    "repo": "juanjiant-bit/JIANT",
@@ -10631,23 +11191,23 @@
   },
   {
    "id": "kwasub",
-   "version": "1.2.10b",
+   "version": "1.2.11b",
    "repo": "Guizmoh/K-WASUB_Firmware_for_FM1",
-   "commit": "849ac869f19e96d3c3b00095e7613e8a67cff21e",
+   "commit": "ac412d66d960c0a218ebd0d1b4b7511abd20881f",
    "pin": "provenance",
    "check": "diverges",
-   "reason": "level +6.4 dB (play)",
-   "date": "2026-12-06"
+   "reason": "level +6.0 dB (play)",
+   "date": "2026-12-07"
   },
   {
    "id": "lofm1",
-   "version": "0.1.0",
+   "version": "0.2.0",
    "repo": "stephencummins/fm1-lofm",
-   "commit": "38055ca1bdd94ae07ce059cc9a97a79b2ab8cc5e",
+   "commit": "d93e8f0de2ced7e74d24f11ed12bc8e1925f4814",
    "pin": "tag",
    "check": "unchecked",
    "reason": "no check ran",
-   "date": "2026-12-04"
+   "date": "2026-12-07"
   },
   {
    "id": "loopheads",
@@ -10721,13 +11281,13 @@
   },
   {
    "id": "matryoshka",
-   "version": "1.36.3",
+   "version": "1.37.0",
    "repo": "glvno/matryoshka",
-   "commit": "15954613e4428498b2af9eee5e36f5f388388e71",
+   "commit": "1eca4c57facc6da92b2f4db1440fc91efebfd498",
    "pin": "tag",
    "check": "unchecked",
    "reason": "no check ran",
-   "date": "2026-12-06"
+   "date": "2026-12-07"
   },
   {
    "id": "mc1",
@@ -11061,13 +11621,13 @@
   },
   {
    "id": "nyma",
-   "version": "1.1",
+   "version": "2.0.1",
    "repo": "Tentacletunes/nyma",
-   "commit": "c5c7d89a71b31f44e34e077e18e65b70a410a3f1",
+   "commit": "275b80fa74b4012fd1af2eeead5d52cba99e720e",
    "pin": "tag",
    "check": "unchecked",
    "reason": "no check ran",
-   "date": "2026-12-04"
+   "date": "2026-12-07"
   },
   {
    "id": "obssynthfm1",
@@ -11091,13 +11651,13 @@
   },
   {
    "id": "openvalive",
-   "version": "0.1.1",
+   "version": "0.3.0",
    "repo": "Tom-Rfid/OpenVALive_FM-1",
-   "commit": "36e3e5623ee3ad0d83735605626228d93ffd4622",
+   "commit": "ae589f0b0a6c305cd103144ba8c79679ec261c06",
    "pin": "tag",
    "check": "unchecked",
    "reason": "no check ran",
-   "date": "2026-11-27"
+   "date": "2026-12-07"
   },
   {
    "id": "oplbendtracker",
@@ -11201,13 +11761,13 @@
   },
   {
    "id": "playloopfm",
-   "version": "1.2.1",
+   "version": "1.4.4",
    "repo": "PerplexOn/playloop-fm",
-   "commit": "2d6189b8939024ac44c8d4edf33a0fa32963da41",
+   "commit": "7d306f180f16190e5439d2ff36907dd5d7139b02",
    "pin": "tag",
    "check": "unchecked",
    "reason": "no check ran",
-   "date": "2026-12-06"
+   "date": "2026-12-07"
   },
   {
    "id": "pocketband",
@@ -11271,13 +11831,13 @@
   },
   {
    "id": "quantumgammawave",
-   "version": "3.3.7",
+   "version": "3.3.31",
    "repo": "Guillel51/Quantum-GammaWave",
-   "commit": "686bbf361ac57f8937452d8343802da5166189be",
+   "commit": "98548cd15ce966a04b11d2def15c432c9b7d5753",
    "pin": "tag",
    "check": "unchecked",
    "reason": "no check ran",
-   "date": "2026-12-06"
+   "date": "2026-12-07"
   },
   {
    "id": "quartz",
@@ -11380,6 +11940,16 @@
    "date": "2026-11-24"
   },
   {
+   "id": "roboseq",
+   "version": "0.1.2",
+   "repo": "joakimskurk/fm1roboseq",
+   "commit": "07b268e5efb7f33f259e6b2b3a47d430ce2a6f64",
+   "pin": "provenance",
+   "check": "unchecked",
+   "reason": "no check ran",
+   "date": "2026-12-07"
+  },
+  {
    "id": "ruido",
    "version": "0.8.2",
    "repo": "miguelhd/ruido",
@@ -11391,13 +11961,13 @@
   },
   {
    "id": "rupture",
-   "version": "2.0.14",
+   "version": "2.1.5",
    "repo": "SikkenWorks/RUPTURE",
-   "commit": "61fa1832859909bc1a0d12c80e16d618eeeb7df7",
+   "commit": "358433b775285efb67f4717ec89840f082528498",
    "pin": "tag",
    "check": "unchecked",
    "reason": "no check ran",
-   "date": "2026-11-19"
+   "date": "2026-12-07"
   },
   {
    "id": "salt",
@@ -11581,23 +12151,23 @@
   },
   {
    "id": "stardistroyer",
-   "version": "0.5.2-beta",
+   "version": "0.5.3-beta",
    "repo": "joakimskurk/fm1stardistroyer",
-   "commit": "8e761e7736f74b2658e14a6e790a3657afc650df",
+   "commit": "384c581fb2a95113c4c84417aca917cdc02f5a7e",
    "pin": "provenance",
    "check": "unchecked",
    "reason": "no check ran",
-   "date": "2026-12-05"
+   "date": "2026-12-07"
   },
   {
-   "id": "strangersynth",
-   "version": "0.9.0",
-   "repo": "swtdr34mz-afk/STRANGER_SYNTH",
-   "commit": "356356ca4a3903c40f60298afb6a1b7903e8d5db",
+   "id": "starfish",
+   "version": "",
+   "repo": "Grandsummoner/starfish",
+   "commit": "5a19ebb925728a734950ef6faeec2a9d08b5acc9",
    "pin": "tag",
-   "check": "diverges",
-   "reason": "screen chord 12.6",
-   "date": "2026-11-27"
+   "check": "unchecked",
+   "reason": "no check ran",
+   "date": "2026-12-07"
   },
   {
    "id": "sy1",
